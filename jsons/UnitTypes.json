@@ -61,11 +61,11 @@
 	{
         "name": "Starship",
         "movementType": "Land",
-        "uniques": ["Special","All tiles cost 1 movement","Can pass through impassable tiles","May travel on Water tiles without embarking","No defensive terrain bonus", "Ignores Zone of Control","Can see over obstacles","May travel on Water tiles without embarking","Eliminates combat penalty for attacking across a coast","Eliminates combat penalty for attacking over a river"]
+        "uniques": ["All tiles cost 1 movement","Can pass through impassable tiles","May travel on Water tiles without embarking","No defensive terrain bonus", "Ignores Zone of Control","Can see over obstacles","May travel on Water tiles without embarking","Eliminates combat penalty for attacking across a coast","Eliminates combat penalty for attacking over a river","Ranged attacks may be performed over obstacles"]
     },
 	{
         "name": "Orbital",
         "movementType": "Air",
-        "uniques": ["Special","Self-destructs when attacking","Cannot be intercepted"]
+        "uniques": ["Self-destructs when attacking","Cannot be intercepted"]
     }
 ]

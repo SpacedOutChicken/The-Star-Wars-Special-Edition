@@ -2,7 +2,7 @@
     "isBaseRuleset": true,
     "constants": {
         "maxXPfromBarbarians":150,
-        "religionLimitBase": 1,
+        "religionLimitBase": 0,
         "religionLimitMultiplier": 1,
         "unitSupplyPerPopulation": 1
     }

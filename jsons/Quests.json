@@ -102,7 +102,7 @@
   },
   {
     "name": "Contest Culture",
-    "description": "The civilization with the largest Culture growth will gain a reward.",
+    "description": "The civilization with the largest Virtue growth will gain a reward.",
     "type": "Global",
     "duration": 30,
     "minimumCivs": 3,
@@ -116,7 +116,7 @@
   },
   {
     "name": "Contest Faith",
-    "description": "The civilization with the largest Faith growth will gain a reward.",
+    "description": "The civilization with the largest Will growth will gain a reward.",
     "type": "Global",
     "duration": 30,
     "minimumCivs": 3,

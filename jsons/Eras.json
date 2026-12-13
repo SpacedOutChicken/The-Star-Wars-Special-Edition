@@ -2,7 +2,7 @@
     {
         "name": "Level 1",
         "researchAgreementCost": 100,
-        "startingSettlerCount": 1, // These values should not include the values given in Difficulties.json
+        "startingSettlerCount": 1,
         "startingSettlerUnit": "Colonizer",
         "startingWorkerCount": 0,
         "startingWorkerUnit": "Droid",
@@ -17,7 +17,7 @@
 	{
         "name": "Level 2",
         "researchAgreementCost": 200,
-        "startingSettlerCount": 1, // These values should not include the values given in Difficulties.json
+        "startingSettlerCount": 1,
 		"startingSettlerUnit": "Colonizer",
         "startingWorkerCount": 0,
         "startingWorkerUnit": "Droid",
@@ -32,7 +32,7 @@
 	{
         "name": "Level 3",
         "researchAgreementCost": 300,
-        "startingSettlerCount": 1, // These values should not include the values given in Difficulties.json
+        "startingSettlerCount": 1,
 		"startingSettlerUnit": "Colonizer",
         "startingWorkerCount": 0,
         "startingWorkerUnit": "Droid",
@@ -48,7 +48,7 @@
 	{
         "name": "Level 4",
         "researchAgreementCost": 400,
-        "startingSettlerCount": 1, // These values should not include the values given in Difficulties.json
+        "startingSettlerCount": 1,
 		"startingSettlerUnit": "Colonizer",
         "startingWorkerCount": 0,
         "startingWorkerUnit": "Droid",
@@ -64,7 +64,7 @@
 	{
         "name": "Level 5",
         "researchAgreementCost": 500,
-        "startingSettlerCount": 1, // These values should not include the values given in Difficulties.json
+        "startingSettlerCount": 1,
 		"startingSettlerUnit": "Colonizer",
         "startingWorkerCount": 1,
         "startingWorkerUnit": "Droid",

@@ -1,144 +1,166 @@
 [
-    // General
 	{
 		"name": "Shelter",
-		"terrainsCanBeBuiltOn": ["Land","Forest","Jungle"],
+		"terrainsCanBeBuiltOn": ["Land"],
 		"food": 2,
 		"turnsToBuild": 6,
-		"uniques": ["[+1 Food] <after discovering [Processing]>","[+1 Food] from [Plains] tiles","[+1 Food] from [Grassland] tiles"],
+		"uniques": [
+			"[+1 Food] <after discovering [Processing]>",
+			"[+1 Food] from [Plains] tiles",
+			"[+1 Food] from [Grassland] tiles",
+			"[+1 Food] for each adjacent [Improvement] <after discovering [Joint Development]>",
+			"Cannot be built on [Strategic resource] tiles",
+			"Cannot be built on [Luxury resource] tiles",
+			"Pillaging this improvement yields approximately [+10 Gold]"
+		],
 		"shortcutKey": "S"
 	},
 	{
+		"name": "Trawler",
+		"terrainsCanBeBuiltOn": ["Water"],
+		"turnsToBuild": 6,
+		"food": 1,
+		"production": 1,
+		"uniques": [
+			"[+1 Food] <after discovering [Supplies]>",
+			"[+1 Food, +1 Production] for each adjacent [Improvement] <after discovering [Joint Development]>",
+			"Pillaging this improvement yields approximately [+10 Gold]"
+		],
+		"shortcutKey": "L"
+	},
+	{
 		"name": "Extractor",
-		"terrainsCanBeBuiltOn": ["Land","Forest","Jungle"],
+		"terrainsCanBeBuiltOn": ["Land"],
 		"food": 1,
 		"production": 1,
 		"turnsToBuild": 6,
-		"uniques": ["Can only be built to improve a resource","[+1 Production] <after discovering [Ore]>"],
+		"uniques": ["Can only be built to improve a resource",
+		"[+1 Production] <after discovering [Ore Extraction]>",
+		"[+1 Production] for each adjacent [Improvement] <after discovering [Joint Development]>",
+		"Pillaging this improvement yields approximately [+18 Gold]"],
 		"shortcutKey": "E"
 	},
 	{
 		"name": "Trade Point",
-		"terrainsCanBeBuiltOn": ["Land","Forest","Jungle"],
+		"terrainsCanBeBuiltOn": ["Land"],
 		"food": 1,
 		"gold": 2,
 		"turnsToBuild": 6,
-		"uniques": ["Can only be built to improve a resource","[+1 Gold] <after discovering [Specialism]>","[+1 Gold] <after discovering [Galactic Trade]>"],
+		"uniques": [
+			"Can only be built to improve a resource",
+			"[+1 Gold] <after discovering [Specialism]>",
+			"[+1 Gold] <after discovering [Galactic Trade]>",
+			"[+1 Gold] for each adjacent [Improvement] <after discovering [Joint Development]>",
+			"Pillaging this improvement yields approximately [+18 Gold]"
+		],
 		"shortcutKey": "T"
-	},
-	// Research
-	{
-		"name": "Laboratory",
-		"terrainsCanBeBuiltOn": ["Land","Forest","Jungle"],
-		"techRequired": "Research",
-		"science": 1,
-		"turnsToBuild": 6,
-		"uniques": ["[+2 Science] for each adjacent [Mountain]"],
-		"shortcutKey": "L"
 	},
 	{
 		"name": "Command Center",
-		"terrainsCanBeBuiltOn": ["Land","Forest","Jungle"],
+		"terrainsCanBeBuiltOn": ["Land"],
 		"techRequired": "Research",
 		"culture": 1,
+		"science": 1,
 		"turnsToBuild": 6,
-		"uniques": ["[+1 Culture, +1 Science] for each adjacent [Hill]"],
+		"uniques": [
+			"[+1 Culture, +1 Science] for each adjacent [Hill]",
+			"[+2 Science] for each adjacent [Mountain]",
+			"[+1 Science] for each adjacent [Improvement] <after discovering [Joint Development]>",
+			"Cannot be built on [resource] tiles",
+			"Pillaging this improvement yields approximately [+15 Gold, +15 Science]"
+		],
 		"shortcutKey": "C"
 	},
 	{
-		"name": "Factory",
-		"terrainsCanBeBuiltOn": ["Land","Forest","Jungle"],
-		"techRequired": "Factories",
-		"production": 1,
-		"turnsToBuild": 6,
-		"uniques": ["Provides [1] [Battery]","Provides [1] [Engine] <after discovering [Spaceports]>","[+1 Production] for each adjacent [Extractor]","[+1 Production] for each adjacent [Power Core]"],
-		"shortcutKey": "Y"
-	},
-	{
-		"name": "Radar Dish",
-		"terrainsCanBeBuiltOn": ["Land","Forest","Jungle"],
-		"techRequired": "Scanning",
-		"culture": 2,
-		"happiness": 1,
-		"science": 1,
-		"turnsToBuild": 6,
-		"uniques": ["Gives a defensive bonus of [25]%"],
-		"shortcutKey": "D"
-	},
-	// Expansion
-	{
 		"name": "Power Core",
-		"terrainsCanBeBuiltOn": ["Land","Forest","Jungle"],
+		"terrainsCanBeBuiltOn": ["Land","Fissure"],
 		"techRequired": "Power Cores",
 		"production": 2,
 		"turnsToBuild": 6,
-		"uniques": ["Provides [3] [Energy]","Provides [1] [Energy] <after discovering [Advanced Energy]>","[+1 Production] <after discovering [Advanced Energy]>"],
+		"uniques": [
+			"Provides [3] [Energy]",
+			"Provides [1] [Energy] <after discovering [Advanced Energy]>",
+			"[+1 Production] for each adjacent [Improvement] <after discovering [Joint Development]>",
+			"[+1 Production] <after discovering [Advanced Energy]>",
+			"Cannot be built on [resource] tiles",
+			"Pillaging this improvement yields approximately [+18 Gold]"
+		],
 		"shortcutKey": "P"
 	},
 	{
 		"name": "Outpost",
-		"terrainsCanBeBuiltOn": ["Land","Forest","Jungle"],
+		"terrainsCanBeBuiltOn": ["Land"],
 		"techRequired": "Outposts",
 		"happiness": 1,
 		"faith": 1,
 		"turnsToBuild": 6,
-		"uniques": ["[+1 Happiness] for each adjacent [Forest]","[+1 Happiness] <after discovering [Temples]>"],
+		"uniques": [
+			"[+1 Happiness] for each adjacent [Forest]",
+			"[+1 Happiness, +1 Faith] <after discovering [Temples]>",
+			"[+1 Happiness, +1 Faith] for each adjacent [Improvement] <after discovering [Joint Development]>",
+			"Cannot be built on [resource] tiles",
+			"Pillaging this improvement yields approximately [+10 Gold, +10 Culture]"
+		],
 		"shortcutKey": "O"
-	},
-	{
-		"name": "Shield Generator",
-		"terrainsCanBeBuiltOn": ["Land","Forest","Jungle"],
-		"techRequired": "Energy Shields",
-		"happiness": 2,
-		"turnsToBuild": 6,
-		"uniques": ["Gives a defensive bonus of [100]%","[+1 Happiness] for each adjacent [Jungle]","[+1 Happiness] <after discovering [Superconductors]>"],
-		"shortcutKey": "G"
 	},
 	// Military
 	{
 		"name": "Military Base",
-		"terrainsCanBeBuiltOn": ["Land","Forest","Jungle"],
+		"terrainsCanBeBuiltOn": ["Land"],
 		"techRequired": "Military Tech",
 		"production": 1,
 		"turnsToBuild": 6,
-		"uniques": ["Can be built outside your borders","Gives a defensive bonus of [75]%"],
+		"uniques": [
+			"Can be built outside your borders",
+			"Gives a defensive bonus of [75]%"
+		],
 		"shortcutKey": "B"
 	},
 	{
 		"name": "Mech Complex",
-		"terrainsCanBeBuiltOn": ["Land","Forest","Jungle"],
+		"terrainsCanBeBuiltOn": ["Land"],
 		"techRequired": "Mechs",
 		"production": 1,
 		"turnsToBuild": 6,
-		"uniques": ["Gives a defensive bonus of [100]%","Adjacent enemy units ending their turn take [20] damage","[+1 Production] for each adjacent [War Center]"],
+		"uniques": [
+			"Gives a defensive bonus of [100]%",
+			"Adjacent enemy units ending their turn take [20] damage",
+			"[+1 Production] for each adjacent [War Center]",
+			"[+1 Production] for each adjacent [Improvement] <after discovering [Joint Development]>",
+			"Cannot be built on [resource] tiles"
+		],
 		"shortcutKey": "M"
 	},
 	{
-		"name": "War Center",
-		"terrainsCanBeBuiltOn": ["Land","Forest","Jungle"],
-		"techRequired": "Tacticians",
-		"culture": 1,
-		"turnsToBuild": 6,
-		"uniques": ["Gives a defensive bonus of [100]%","Adjacent enemy units ending their turn take [15] damage","[+1 Culture] for each adjacent [Hill]","[+1 Culture] for each adjacent [Mech Complex]"],
-		"shortcutKey": "W"
-	},
-	{
 		"name": "Spaceport",
-		"terrainsCanBeBuiltOn": ["Land","Forest","Jungle"],
+		"terrainsCanBeBuiltOn": ["Land"],
 		"techRequired": "Spaceports",
 		"production": 1,
 		"happiness": 1,
 		"turnsToBuild": 6,
-		"uniques": ["[+1 Production] for each adjacent [Coast]","[+1 Production, +1 Happiness] for each adjacent [Spaceport]"],
+		"uniques": [
+			"[+1 Production] for each adjacent [Coast]",
+			"[+1 Production, +1 Happiness] for each adjacent [Spaceport]",
+			"Cannot be built on [resource] tiles",
+			"Pillaging this improvement yields approximately [+18 Gold]"
+		],
 		"shortcutKey": "A"
 	},
 	// Force
 	{
 		"name": "Force Temple",
-		"terrainsCanBeBuiltOn": ["Land","Forest","Jungle"],
+		"terrainsCanBeBuiltOn": ["Land"],
 		"faith": 2,
-		"turnsToBuild": 20,
-		"uniques": ["Can only be built to improve a resource","[+1 Faith] for each adjacent [Forest]","[+1 Faith] for each adjacent [Jungle]","[+2 Faith] <after discovering [Temples]>"],
+		"turnsToBuild": 10,
+		"uniques": [
+			"Can only be built to improve a resource",
+			"[+1 Faith] for each adjacent [Forest]",
+			"[+1 Faith] for each adjacent [Jungle]",
+			"[+2 Faith] <after discovering [Temples]>",
+			"[+1 Faith] for each adjacent [Improvement] <after discovering [Joint Development]>",
+			"Provides [1] [Kyber]",
+			"Pillaging this improvement yields approximately [+10 Gold, +10 Faith]"
+		],
 		"shortcutKey": "F"
 	},
 	// Transportation
@@ -147,7 +169,7 @@
 		"terrainsCanBeBuiltOn": ["Land"],
 		"turnsToBuild": 4,
 		"techRequired": "Expansion",
-		"uniques": ["Can be built outside your borders"],
+		"uniques": ["Can be built outside your borders", "Costs [1] [Gold] per turn"],
 		"shortcutKey": "R"
 	},
 	{
@@ -155,47 +177,47 @@
 		"terrainsCanBeBuiltOn": ["Land"],
 		"turnsToBuild": 4,
 		"techRequired": "Energy Roads",
-		"uniques": ["Can be built outside your borders"],
+		"uniques": ["Can be built outside your borders", "Costs [2] [Gold] per turn"],
 		"shortcutKey": "R"
 	},
 	//Unique
 	{
 		"name": "Remove Road",
 		"turnsToBuild": 2,
-		"uniques": ["Can be built outside your borders"],
+		"uniques": ["Can be built outside your borders","Excluded from map editor"]
 	},
 	{
 		"name": "Remove Railroad",
 		"turnsToBuild": 2,
-		"uniques": ["Can be built outside your borders"]
+		"uniques": ["Can be built outside your borders","Excluded from map editor"]
 	},
 	{
 		"name": "Cancel improvement order",
-		"uniques": ["Can be built outside your borders"],
+		"uniques": ["Can be built outside your borders","Excluded from map editor"],
 		"shortcutKey": "."
 	},
 	{
 		"name": "Remove Forest",
-		"turnsToBuild": 4,
-		"uniques": ["Can be built outside your borders"],
+		"turnsToBuild": 2,
+		"uniques": ["Can be built outside your borders","Excluded from map editor"],
 		"shortcutKey": "X"
 	},
 	{
 		"name": "Remove Jungle",
 		"turnsToBuild": 4,
-		"uniques": ["Can be built outside your borders"],
+		"uniques": ["Can be built outside your borders","Excluded from map editor"],
 		"shortcutKey": "X"
 	},
 	{
 		"name": "Remove Fallout",
 		"turnsToBuild": 2,
-		"uniques": ["Can be built outside your borders"],
+		"uniques": ["Can be built outside your borders","Excluded from map editor"],
 		"shortcutKey": "X"
 	},
 	{
 		"name": "Remove Swamp",
 		"turnsToBuild": 4,
-		"uniques": ["Can be built outside your borders"],
+		"uniques": ["Can be built outside your borders","Excluded from map editor"],
 		"shortcutKey": "X"
 	},
 	{
@@ -203,7 +225,7 @@
         "terrainsCanBeBuiltOn": ["Land"],
         "turnsToBuild": 2,
         "shortcutKey": "E",
-        "uniques": ["Unbuildable"],
+        "uniques": ["Unbuildable","Excluded from map editor"],
         "civilopediaText": [{"text":"Repairs a pillaged Improvement or Route"}]
     },
 
@@ -215,21 +237,153 @@
 	{ 
 		"name": "City ruins", 
 		"terrainsCanBeBuiltOn": ["Land"],
-		"uniques": ["Unpillagable","Unbuildable","Will be replaced by automated workers"],
+		"uniques": ["Unpillagable","Unbuildable"],
         "civilopediaText": [{"text":"A bleak reminder of the destruction wreaked by War"}]
 	},
 	{ 
 		"name": "City center", 
 		"terrainsCanBeBuiltOn": ["Land"],
-		"uniques": ["Unpillagable","Irremovable","[+1 Food] for each adjacent [Improvement]","Ensures a minimum tile yield of [+2 Food, +1 Production]","Unbuildable"],
+		"uniques": [
+			"Unpillagable",
+			"Irremovable",
+			"[+1 Food] for each adjacent [Improvement] <after discovering [Joint Development]>",
+			"Ensures a minimum tile yield of [+2 Food, +1 Production]",
+			"Unbuildable",
+			"Excluded from map editor"
+		],
         "civilopediaText": [
 			{"text":"Marks the center of a city"}]
 	},
 	{ 
-		"name": "Barbarian encampment", 
+		"name": "Pirate encampment", 
 		"terrainsCanBeBuiltOn": ["Land"],
-		"uniques": ["Unpillagable","Unbuildable"],
+		"uniques": ["Unpillagable","Unbuildable","Excluded from map editor", "Marks a barbarian camp"],
         "civilopediaText": [{"text":"Home to ruthless pirates, will spawn a hostile unit from time to time"}]
+	},
+	// Great improvements
+	{
+		"name": "Enhanced Trade Point",
+		"terrainsCanBeBuiltOn": ["Land"],
+		"food": 2,
+		"gold": 5,
+		"uniques": [
+			"Great Improvement",
+			"[+1 Gold] <after discovering [Specialism]>",
+			"[+1 Gold] <after discovering [Galactic Trade]>",
+			"[+1 Gold] for each adjacent [Improvement] <after discovering [Joint Development]>",
+			"Removes removable features when built",
+			"Will not be replaced by automated workers",
+			"Pillaging this improvement yields approximately [+20 Gold]"
+		]
+	},
+	{
+		"name": "Force Monastery",
+		"terrainsCanBeBuiltOn": ["Land"],
+		"food": 1,
+		"faith": 6,
+		"uniques": [
+			"Great Improvement",
+			"[+1 Faith] for each adjacent [Forest]",
+			"[+1 Faith] for each adjacent [Jungle]",
+			"[+2 Faith] <after discovering [Temples]>",
+			"[+1 Faith] for each adjacent [Improvement] <after discovering [Joint Development]>",
+			"Provides [1] [Kyber]",
+			"Removes removable features when built",
+			"Will not be replaced by automated workers",
+			"Pillaging this improvement yields approximately [+20 Gold, +10 Faith]"
+		]
+	},
+	{
+		"name": "Factory",
+		"terrainsCanBeBuiltOn": ["Land"],
+		"production": 4,
+		"uniques": [
+			"Great Improvement",
+			"Provides [1] [Charge]",
+			"Provides [1] [Fuel] <after discovering [Spaceports]>",
+			"Provides [1] [Energy]",
+			"[+1 Production] for each adjacent [Extractor]",
+			"[+1 Production] for each adjacent [Power Core]",
+			"[+1 Production] for each adjacent [Improvement] <after discovering [Joint Development]>",
+			"Removes removable features when built",
+			"Will not be replaced by automated workers",
+			"Pillaging this improvement yields approximately [+20 Gold, +10 Science]"
+		]
+	},
+	{
+		"name": "Laboratory",
+		"terrainsCanBeBuiltOn": ["Land"],
+		"science": 8,
+		"uniques": [
+			"Great Improvement",
+			"[+2 Science] for each adjacent [Mountain]",
+			"[+1 Science] for each adjacent [Command Center]",
+			"[+1 Science] for each adjacent [Improvement] <after discovering [Joint Development]>",
+			"Removes removable features when built",
+			"Will not be replaced by automated workers",
+			"Pillaging this improvement yields approximately [+20 Gold, +10 Science]"
+		]
+	},
+	{
+		"name": "War Center",
+		"terrainsCanBeBuiltOn": ["Land"],
+		"culture": 1,
+		"uniques": [
+			"Great Improvement",
+			"Gives a defensive bonus of [100]%",
+			"Adjacent enemy units ending their turn take [30] damage",
+			"[+1 Culture] for each adjacent [Hill]",
+			"[+1 Culture] for each adjacent [Mech Complex]",
+			"Can be built just outside your borders",
+        	"Gain control over [all] tiles in a [1]-tile radius",
+			"Removes removable features when built",
+			"Will not be replaced by automated workers",
+			"Pillaging this improvement yields approximately [+20 Gold, +10 Culture]"
+		]
+	},
+	{
+		"name": "Radar Dish",
+		"terrainsCanBeBuiltOn": ["Land"],
+		"culture": 4,
+		"happiness": 1,
+		"science": 1,
+		"uniques": [
+			"Great Improvement",
+			"Gives a defensive bonus of [25]%",
+			"[+1 Culture] for each adjacent [Improvement] <after discovering [Joint Development]>",
+			"Removes removable features when built",
+			"Will not be replaced by automated workers",
+			"Pillaging this improvement yields approximately [+20 Gold, +10 Culture]"
+		]
+	},
+	{
+		"name": "Enhanced Shelter",
+		"terrainsCanBeBuiltOn": ["Land"],
+		"food": 5,
+		"uniques": [
+			"Great Improvement",
+			"[+1 Food] <after discovering [Processing]>",
+			"[+1 Food] from [Plains] tiles",
+			"[+1 Food] from [Grassland] tiles",
+			"[+1 Food] for each adjacent [Improvement] <after discovering [Joint Development]>",
+			"Removes removable features when built",
+			"Will not be replaced by automated workers",
+			"Pillaging this improvement yields approximately [+20 Gold]"
+		]
+	},
+	{
+		"name": "Shield Generator",
+		"terrainsCanBeBuiltOn": ["Land"],
+		"happiness": 4,
+		"uniques": [
+			"Great Improvement",
+			"Gives a defensive bonus of [100]%",
+			"[+1 Happiness] for each adjacent [Jungle]",
+			"[+1 Happiness] <after discovering [Superconductors]>",
+			"[+1 Happiness] for each adjacent [Improvement] <after discovering [Joint Development]>",
+			"Removes removable features when built",
+			"Will not be replaced by automated workers",
+			"Pillaging this improvement yields approximately [+20 Gold, +10 Culture]"
+		]
 	}
-	// Wonders
 ]

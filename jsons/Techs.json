@@ -4,7 +4,7 @@
 		"era": "Level 1",
 		"techCost": 10,
 		"buildingCost": 10,
-		"wonderCost": 10,
+		"wonderCost": 20,
 		"techs": [
 			{
 				"name": "Center Bases",
@@ -18,7 +18,7 @@
 		"era": "Level 1",
 		"techCost": 18,
 		"buildingCost": 18,
-		"wonderCost": 18,
+		"wonderCost": 36,
 		"techs": [
 			{
 				"name": "Research",
@@ -28,7 +28,8 @@
 			{
 				"name": "Expansion",
 				"row": 5,
-				"prerequisites": ["Center Bases"]
+				"prerequisites": ["Center Bases"],
+				"uniques": ["Improves movement speed on roads","Roads connect tiles across rivers"]
 			},
 			{
 				"name": "Military Tech",
@@ -42,7 +43,7 @@
 		"era": "Level 1",
 		"techCost": 30,
 		"buildingCost": 24,
-		"wonderCost": 24,
+		"wonderCost": 48,
 		"techs": [
 			{
 				"name": "Organization",
@@ -81,7 +82,7 @@
 		"era": "Level 2",
 		"techCost": 64,
 		"buildingCost": 36,
-		"wonderCost": 36,
+		"wonderCost": 72,
 		"techs": [
 			{
 				"name": "Processing",
@@ -106,16 +107,11 @@
 		"era": "Level 2",
 		"techCost": 92,
 		"buildingCost": 48,
-		"wonderCost": 48,
+		"wonderCost": 96,
 		"techs": [
 			{
-				"name": "Ore",
+				"name": "Ore Extraction",
 				"row": 1,
-				"prerequisites": ["Processing"]
-			},
-			{
-				"name": "Nova",
-				"row": 3,
 				"prerequisites": ["Processing"]
 			},
 			{
@@ -145,12 +141,12 @@
 		"era": "Level 3",
 		"techCost": 181,
 		"buildingCost": 96,
-		"wonderCost": 96,
+		"wonderCost": 192,
 		"techs": [
 			{
 				"name": "Specialism",
 				"row": 2,
-				"prerequisites": ["Ore","Nova"]
+				"prerequisites": ["Ore Extraction","Outposts"]
 			},
 			{
 				"name": "Advanced Energy",
@@ -169,13 +165,13 @@
 		"era": "Level 3",
 		"techCost": 250,
 		"buildingCost": 128,
-		"wonderCost": 128,
+		"wonderCost": 256,
 		"techs": [
 			{
 				"name": "Joint Development",
 				"row": 1,
 				"prerequisites": ["Specialism"],
-				"uniques": ["[+100]% Yield from every [Improvement]"]
+				"uniques": ["[+100]% Yield from every [Natural Wonder]","Enables conversion of city production to [Science]"]
 			},
 			{
 				"name": "Factories",
@@ -190,7 +186,8 @@
 			{
 				"name": "Energy Roads",
 				"row": 5,
-				"prerequisites": ["Advanced Energy"]
+				"prerequisites": ["Advanced Energy"],
+				"uniques": ["[+1] Movement <for [Embarked] units>"]
 			},
 			{
 				"name": "Energy Shields",
@@ -214,7 +211,7 @@
 		"era": "Level 4",
 		"techCost": 512,
 		"buildingCost": 180,
-		"wonderCost": 180,
+		"wonderCost": 360,
 		"techs": [
 			{
 				"name": "Optimization",
@@ -238,7 +235,7 @@
 		"era": "Level 4",
 		"techCost": 700,
 		"buildingCost": 240,
-		"wonderCost": 240,
+		"wonderCost": 480,
 		"techs": [
 			{
 				"name": "Scanning",
@@ -282,7 +279,7 @@
 		"era": "Level 5",
 		"techCost": 2440,
 		"buildingCost": 480,
-		"wonderCost": 480,
+		"wonderCost": 960,
 		"techs": [
 			{
 				"name": "Heroes",
@@ -296,7 +293,7 @@
 		"era": "Level 5",
 		"techCost": 2500,
 		"buildingCost": 480,
-		"wonderCost": 480,
+		"wonderCost": 960,
 		"techs": [
 			{
 				"name": "Future Tech",

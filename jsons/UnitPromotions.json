@@ -1,24 +1,669 @@
 [
-    //Exclusives
+	//General
+	{
+		"name": "Heal Instantly",
+		"uniques": ["[This Unit] heals [50] HP", "Doing so will consume this opportunity to choose a Promotion"],
+		"unitTypes": ["Recon","Battler","Ranged Battler","Mounted","Mech","Siege","Fighter","Bomber","Interceptor","Starship","Jedi"],
+		"row": 0,
+		"column": 0
+	},	
+	//Recon
+	{
+		"name": "Macrobinoculars",
+		"uniques": ["[+1] Sight"],
+		"unitTypes": ["Recon","Battler","Ranged Battler","Mounted","Mech","Siege"],
+		"column": 1,
+        "row": 1
+	},
+	{
+		"name": "Scramble",
+		"uniques": ["[+20]% Strength <when defending>"],
+		"unitTypes": ["Recon"],
+		"column": 2,
+        "row": 1
+	},
+	{
+		"name": "Terrain Adapt",
+		"prerequisites": ["Macrobinoculars"],
+		"uniques": ["[+1] Movement"],
+		"unitTypes": ["Recon"],
+		"column": 1,
+		"row": 2
+	},
+	{
+		"name": "Setting Camp",
+		"prerequisites": ["Scramble"],
+		"uniques": ["[+15] HP when healing <in [Foreign Land] tiles>"],
+		"unitTypes": ["Recon"],
+		"column": 2,
+		"row": 2
+	},
+	{
+		"name": "Undercover",
+		"prerequisites": ["Terrain Adapt"],
+		"uniques": ["May enter foreign tiles without open borders"],
+		"unitTypes": ["Recon"],
+		"column": 1,
+		"row": 3
+	},
+	{
+		"name": "Ambush Squad",
+		"prerequisites": ["Setting Camp"],
+		"uniques": ["[+50]% Strength <when attacking>"],
+		"unitTypes": ["Recon"],
+		"column": 2,
+		"row": 3
+	},
+	{
+		"name": "Elite Recon",
+		"prerequisites": ["Undercover","Ambush Squad"],
+		"uniques": ["Withdraws before melee combat <with [50]% chance>"],
+		"unitTypes": ["Recon"],
+		"column": 1,
+		"row": 4
+	},
+	//Battler
+	{
+		"name": "Frontlines",
+		"uniques": ["[+20]% Strength <vs [Melee] units>"],
+		"unitTypes": ["Battler","Mounted","Mech"],
+		"column": 3,
+		"row": 1
+	},
+	{
+		"name": "Disruption",
+		"uniques": ["[+20]% Strength <vs [Ranged] units> <when attacking>"],
+		"unitTypes": ["Battler","Mounted"],
+		"column": 4,
+		"row": 1
+	},
+	{
+		"name": "Thermal Detonator",
+		"prerequisites": ["Frontlines"],
+		"uniques": ["[+30]% Strength <vs [Armor] units> <when defending>"],
+		"unitTypes": ["Battler"],
+		"column": 3,
+		"row": 2
+	},
+	{
+		"name": "Chokepoint",
+		"prerequisites": ["Disruption"],
+		"uniques": ["[+30]% Strength <when fighting in [Rough terrain] tiles>"],
+		"unitTypes": ["Battler"],
+		"column": 4,
+		"row": 2
+	},
+	{
+		"name": "Field Supplies",
+		"prerequisites": ["Thermal Detonator"],
+		"uniques": ["[+10] HP when healing"],
+		"unitTypes": ["Battler"],
+		"column": 3,
+		"row": 3
+	},
+	{
+		"name": "Urban Specialist",
+		"prerequisites": ["Chokepoint"],
+		"uniques": ["[+50]% Strength <vs cities>"],
+		"unitTypes": ["Battler"],
+		"column": 4,
+		"row": 3
+	},
+	{
+		"name": "Battler Logistics",
+		"prerequisites": ["Field Supplies","Urban Specialist"],
+		"uniques": ["[1] additional attacks per turn"],
+		"unitTypes": ["Battler"],
+		"column": 3,
+		"row": 4
+	},
+	{
+		"name": "Cover I",
+		"uniques": ["[+25]% Strength <vs [Ranged] units> <when defending>"],
+		"unitTypes": ["Recon","Battler","Mounted","Mech"],
+		"column": 5,
+		"row": 1
+	},
+	{
+		"name": "Cover II",
+		"prerequisites": ["Cover I"],
+		"uniques": ["[+25]% Strength <vs [Ranged] units> <when defending>"],
+		"unitTypes": ["Recon","Battler","Mounted","Mech"],
+		"column": 5,
+		"row": 2
+	},
+	//Ranged Battler
+	{
+		"name": "Strike I",
+		"uniques": ["[+15]% Strength <when attacking>"],
+		"unitTypes": ["Ranged Battler","Siege"],
+		"column": 6,
+		"row": 1
+	},
+	{
+		"name": "Retaliation",
+		"uniques": ["[+25]% Strength <when defending>"],
+		"unitTypes": ["Ranged Battler","Siege"],
+		"column": 7,
+		"row": 1
+	},
+	{
+		"name": "Strike II",
+		"prerequisites": ["Strike I"],
+		"uniques": ["[+15]% Strength <when attacking>"],
+		"unitTypes": ["Ranged Battler","Siege"],
+		"column": 6,
+		"row": 2
+	},
+	{
+		"name": "Reinforced Blasters",
+		"prerequisites": ["Retaliation"],
+		"uniques": ["[+25]% Strength <vs [Armor] units> <when attacking>"],
+		"unitTypes": ["Ranged Battler","Siege"],
+		"column": 7,
+		"row": 2
+	},
+	{
+		"name": "Strike III",
+		"prerequisites": ["Strike II"],
+		"uniques": ["[+15]% Strength <when attacking>"],
+		"unitTypes": ["Ranged Battler","Siege"],
+		"column": 6,
+		"row": 3
+	},
+	{
+		"name": "Seeker Missiles",
+		"prerequisites": ["Reinforced Blasters"],
+		"uniques": ["Ranged attacks may be performed over obstacles"],
+		"unitTypes": ["Ranged Battler","Siege"],
+		"column": 7,
+		"row": 3
+	},
+	{
+		"name": "Portable Scanners",
+		"prerequisites": ["Strike III","Reinforced Blasters"],
+		"uniques": ["[+1] Range"],
+		"unitTypes": ["Ranged Battler","Siege"],
+		"column": 6,
+		"row": 4
+	},
+	{
+		"name": "Cleanup Crew",
+		"uniques": ["[+15]% Strength <vs [Wounded] units>"],
+		"unitTypes": ["Recon","Battler","Ranged Battler","Mounted","Mech","Siege","Fighter","Bomber","Interceptor"],
+		"column": 8,
+		"row": 1
+	},
+	//Mounted
+	{
+		"name": "Fusion Cutter I",
+		"uniques": ["[+25]% Strength <vs [Armor] units> <when attacking>","[+50]% Strength <vs cities> <when attacking>"],
+		"unitTypes": ["Mounted"],
+		"column": 9,
+		"row": 1
+	},
+	{
+		"name": "Open Combat",
+		"uniques": ["[+20]% Strength <when fighting in [Open terrain] tiles>"],
+		"unitTypes": ["Mounted"],
+		"column": 10,
+		"row": 1
+	},
+	{
+		"name": "Fusion Cutter II",
+		"prerequisites": ["Fusion Cutter I"],
+		"uniques": ["[+25]% Strength <vs [Armor] units> <when attacking>","[+50]% Strength <vs cities> <when attacking>"],
+		"unitTypes": ["Mounted"],
+		"column": 9,
+		"row": 2
+	},
+	{
+		"name": "Turbo Engine",
+		"prerequisites": ["Open Combat"],
+		"uniques": ["[+2] Movement"],
+		"unitTypes": ["Mounted"],
+		"column": 10,
+		"row": 2
+	},
+	{
+		"name": "Fusion Cutter III",
+		"prerequisites": ["Fusion Cutter II"],
+		"uniques": ["[+25]% Strength <vs [Armor] units> <when attacking>","[+50]% Strength <vs cities> <when attacking>"],
+		"unitTypes": ["Mounted"],
+		"column": 9,
+		"row": 3
+	},
+	{
+		"name": "Rush Repairs",
+		"prerequisites": ["Turbo Engine"],
+		"uniques": ["[+5] HP when healing","[+5] HP when healing <in [Foreign Land] tiles>"],
+		"unitTypes": ["Mounted"],
+		"column": 10,
+		"row": 3
+	},
+	{
+		"name": "March",
+		"prerequisites": ["Fusion Cutter III","Rush Repairs"],
+		"uniques": ["Unit will heal every turn, even if it performs an action"],
+		"unitTypes": ["Mounted"],
+		"column": 9,
+		"row": 4
+	},
+	//Mech
+	{
+		"name": "Light Armor",
+		"uniques": ["[+1] Movement"],
+		"unitTypes": ["Mech","Siege"],
+		"column": 11,
+		"row": 1
+	},
+	{
+		"name": "Reinforced Plating",
+		"uniques": ["[+20]% Strength <when defending>"],
+		"unitTypes": ["Mech","Siege"],
+		"column": 12,
+		"row": 1
+	},
+	{
+		"name": "Hostile Takeover",
+		"prerequisites": ["Light Armor"],
+		"uniques": ["[+10]% Strength <when attacking>","[+25]% Strength <vs cities>"],
+		"unitTypes": ["Mech"],
+		"column": 11,
+		"row": 2
+	},
+	{
+		"name": "Air Defense",
+		"prerequisites": ["Reinforced Plating"],
+		"uniques": ["[+25]% Strength <vs [Air] units>","[25]% chance to intercept air attacks"],
+		"unitTypes": ["Mech"],
+		"column": 12,
+		"row": 2
+	},
+	{
+		"name": "Field Repairs",
+		"prerequisites": ["Hostile Takeover"],
+		"uniques": ["[+15] HP when healing <in [Foreign Land] tiles>"],
+		"unitTypes": ["Mech"],
+		"column": 11,
+		"row": 3
+	},
+	{
+		"name": "Open Warfare",
+		"prerequisites": ["Air Defense"],
+		"uniques": ["[+1] Movement","[+20]% Strength <when fighting in [Open terrain] tiles>"],
+		"unitTypes": ["Mech"],
+		"column": 12,
+		"row": 3
+	},
     {
+		"name": "Blitz",
+		"prerequisites": ["Field Repairs","Open Warfare"],
+		"uniques": ["[1] additional attacks per turn"],
+		"unitTypes": ["Mech"],
+		"column": 11,
+		"row": 4
+	},
+	{
+		"name": "Raid Supplies",
+		"uniques": ["No movement cost to pillage"],
+		"unitTypes": ["Mech","Battler","Mounted"],
+		"column": 13,
+		"row": 1
+	},
+	//Siege
+	{
+		"name": "Targeted Strikes",
+		"uniques": ["[+20]% Strength <vs [Infantry] units> <when attacking>"],
+		"unitTypes": ["Siege"],
+		"column": 14,
+		"row": 1
+	},
+	{
+		"name": "Crew Defenses",
+		"uniques": ["[+20]% Strength <vs [Infantry] units> <when defending>"],
+		"unitTypes": ["Siege"],
+		"column": 17,
+		"row": 1
+	},
+	{
+		"name": "Dispersion Strike",
+		"prerequisites": ["Targeted Strikes"],
+		"uniques": ["[+20]% Strength <vs [Infantry] units>"],
+		"unitTypes": ["Siege"],
+		"column": 14,
+		"row": 2
+	},
+	{
+		"name": "Armor Shells",
+		"prerequisites": ["Targeted Strikes"],
+		"uniques": ["[+20]% Strength <vs [Armor] units>","[+20]% Strength <vs cities>"],
+		"unitTypes": ["Siege"],
+		"column": 15,
+		"row": 2
+	},
+	{
+		"name": "Supply Guard",
+		"prerequisites": ["Dispersion Strike"],
+		"uniques": ["[+10] HP when healing <in [Foreign Land] tiles>"],
+		"unitTypes": ["Siege"],
+		"column": 14,
+		"row": 3
+	},
+	{
+		"name": "Deploy Flares",
+		"prerequisites": ["Dispersion Strike"],
+		"uniques": ["[+50]% Strength <vs [Air] units> <when defending>"],
+		"unitTypes": ["Siege"],
+		"column": 15,
+		"row": 3
+	},
+	{
+		"name": "Expertise",
+		"prerequisites": ["Supply Guard","Deploy Flares"],
+		"uniques": ["Can move after attacking"],
+		"unitTypes": ["Siege"],
+		"column": 14,
+		"row": 4
+	},
+	{
+		"name": "Supply Refill",
+		"prerequisites": ["Dispersion Strike"],
+		"uniques": ["May heal outside of friendly territory","[+10] HP when healing"],
+		"unitTypes": ["Ranged Battler","Mech","Siege"],
+		"column": 16,
+		"row": 3
+	},
+	//Fighter
+	{
+		"name": "Air Combat I",
+		"uniques": ["[+40]% Damage when intercepting","[+40]% Strength when performing Air Sweep"],
+		"unitTypes": ["Fighter","Interceptor"],
+		"column": 18,
+		"row": 1
+	},
+	{
+		"name": "Air Perimeter",
+		"uniques": ["[+3] Sight"],
+		"unitTypes": ["Fighter","Bomber","Interceptor"],
+		"column": 19,
+		"row": 1
+	},
+	{
+		"name": "Air Combat II",
+		"prerequisites": ["Air Combat I"],
+		"uniques": ["[+40]% Damage when intercepting","[+40]% Strength when performing Air Sweep"],
+		"unitTypes": ["Fighter","Interceptor"],
+		"column": 18,
+		"row": 2
+	},
+	{
+		"name": "Air Raids",
+		"prerequisites": ["Air Perimeter"],
+		"uniques": ["[+50]% Strength <vs [Infantry] units>"],
+		"unitTypes": ["Fighter"],
+		"column": 19,
+		"row": 2
+	},
+	{
+		"name": "Air Combat III",
+		"prerequisites": ["Air Combat II"],
+		"uniques": ["[+40]% Damage when intercepting","[+40]% Strength when performing Air Sweep"],
+		"unitTypes": ["Fighter","Interceptor"],
+		"column": 18,
+		"row": 3
+	},
+	{
+		"name": "Air Repair",
+		"prerequisites": ["Air Raids","Air Combat III"],
+		"uniques": ["Unit will heal every turn, even if it performs an action"],
+		"unitTypes": ["Fighter","Interceptor"],
+		"column": 19,
+		"row": 4
+	},
+	{
+		"name": "Sortie",
+		"prerequisites": ["Air Combat III"],
+		"uniques": ["[1] extra interceptions may be made per turn"],
+		"unitTypes": ["Fighter","Interceptor"],
+		"column": 18,
+		"row": 4
+	},
+	{
+		"name": "Operational Range",
+		"uniques": ["[+2] Range"],
+		"unitTypes": ["Fighter","Bomber","Interceptor"],
+		"column": 20,
+		"row": 1
+	},
+	//Bomber
+	{
+		"name": "Siege I",
+		"uniques": ["[+50]% Strength <vs cities>"],
+		"unitTypes": ["Bomber"],
+		"column": 21,
+		"row": 1
+	},
+	{
+		"name": "Heavy Bombs",
+		"prerequisites": ["Air Perimeter"],
+		"uniques": ["[+50]% Strength <vs [Armor] units>"],
+		"unitTypes": ["Bomber","Fighter"],
+		"column": 19,
+		"row": 3
+	},
+	{
+		"name": "Siege II",
+		"prerequisites": ["Siege I"],
+		"uniques": ["[+50]% Strength <vs cities>"],
+		"unitTypes": ["Bomber"],
+		"column": 21,
+		"row": 2
+	},
+	{
+		"name": "Supply Drop",
+		"prerequisites": ["Heavy Bombs"],
+		"uniques": ["Heals [20] damage if it kills a unit"],
+		"unitTypes": ["Bomber"],
+		"column": 20,
+		"row": 4
+	},
+	{
+		"name": "Logic Strike",
+		"prerequisites": ["Siege II"],
+		"uniques": ["[1] additional attacks per turn"],
+		"unitTypes": ["Bomber"],
+		"column": 22,
+		"row": 3
+	},
+	{
+		"name": "Evasion",
+		"prerequisites": ["Supply Drop"],
+		"uniques": ["Damage taken from interception reduced by [50]%"],
+		"unitTypes": ["Bomber"],
+		"column": 19,
+		"row": 5
+	},
+	//Interceptor
+	{
+		"name": "Tactical Deployment",
+		"uniques": ["Can move after attacking"],
+		"unitTypes": ["Interceptor"],
+		"column": 23,
+		"row": 1
+	},
+	//Starship
+	{
+		"name": "Hyperdrive I",
+		"uniques": ["[+1] Movement"],
+		"unitTypes": ["Starship"],
+		"column": 24,
+		"row": 1
+	},
+	{
+		"name": "Hyperdrive II",
+		"prerequisites": ["Hyperdrive I"],
+		"uniques": ["[+1] Movement","[+1] Sight"],
+		"unitTypes": ["Starship"],
+		"column": 24,
+		"row": 2
+	},
+	{
+		"name": "Turrets",
+		"prerequisites": ["Hyperdrive II"],
+		"uniques": ["[+15]% Strength <vs [Military] units>","[+20]% Strength <vs cities>"],
+		"unitTypes": ["Starship"],
+		"column": 24,
+		"row": 3
+	},
+	{
+		"name": "Flight Deck I",
+		"uniques": ["Can carry [1] extra [Aircraft] units"],
+		"unitTypes": ["Starship"],
+		"column": 26,
+		"row": 1
+	},
+	{
+		"name": "Flight Deck II",
+		"prerequisites": ["Flight Deck I"],
+		"uniques": ["Can carry [1] extra [Aircraft] units"],
+		"unitTypes": ["Starship"],
+		"column": 26,
+		"row": 2
+	},
+	{
+		"name": "Air Defenses",
+		"prerequisites": ["Flight Deck II"],
+		"uniques": ["[+15]% Strength <vs [Air] units>","[50]% chance to intercept air attacks"],
+		"unitTypes": ["Starship"],
+		"column": 26,
+		"row": 3
+	},
+	{
+		"name": "Maintenance Crew",
+		"prerequisites": ["Hyperdrive II"],
+		"uniques": ["Unit will heal every turn, even if it performs an action","May heal outside of friendly territory"],
+		"unitTypes": ["Starship"],
+		"column": 25,
+		"row": 3
+	},
+	//Jedi
+	{
+		"name": "Force Stamina",
+		"uniques": ["[+20]% Strength <when defending>"],
+		"unitTypes": ["Jedi"],
+		"column": 27,
+		"row": 1
+	},
+	{
+		"name": "Force Speed",
+		"uniques": ["[+1] Movement"],
+		"unitTypes": ["Jedi"],
+		"column": 28,
+		"row": 1
+	},
+	{
+		"name": "Force Concentration",
+		"prerequisites": ["Force Stamina"],
+		"uniques": ["[+5] HP when healing","[+10] HP when healing <in [Foreign Land] tiles>"],
+		"unitTypes": ["Jedi"],
+		"column": 27,
+		"row": 2
+	},
+	{
+		"name": "Mind Trick",
+		"prerequisites": ["Force Speed"],
+		"uniques": ["[-10]% Strength for enemy [Military] units in adjacent [All] tiles"],
+		"unitTypes": ["Jedi"],
+		"column": 28,
+		"row": 2
+	},
+	{
+		"name": "Force Grip",
+		"prerequisites": ["Force Concentration","Mind Trick"],
+		"uniques": ["[+20]% Strength <vs [Armor] units>","[+20]% Strength <vs [Mounted] units>"],
+		"unitTypes": ["Jedi"],
+		"column": 27,
+		"row": 3
+	},
+	{
+		"name": "Tactical Movement",
+		"uniques": ["Ignores Zone of Control","Withdraws before melee combat <with [75]% chance>"],
+		"unitTypes": ["Recon","Battler","Ranged Battler","Mounted","Mech","Siege","Jedi"],
+		"column": 29,
+		"row": 1
+	},
+	{
 		"name": "Lightsaber",
-		"uniques": ["[+20]% Strength <vs [Armor] units>","[+30]% Strength <vs cities>"]
+		"uniques": ["[+20]% Strength <vs [Armor] units>","[+30]% Strength <vs cities>"],
+		"column": 30,
+		"row": 1
 	},
 	{
 		"name": "Darksaber",
-		"uniques": ["[+20]% Strength <vs [Armor] units>","[+30]% Strength <vs cities>","[+10]% Strength <vs [Jedi] units>"]
-	}
-	{
-		"name": "Electrostaff",
-		"uniques": ["[+20]% Strength <vs [Infantry] units>","[+30]% Strength <vs [Armor] units>"]
+		"uniques": ["[+10]% Strength <vs [Jedi] units>"],
+		"column": 31,
+		"row": 1
 	},
 	{
-		"name": "Energy Shield",
-		"uniques": ["[+25]% Strength <when defending>"]
+		"name": "Lightsaber Deflect",
+		"prerequisites": ["Lightsaber"],
+		"uniques": ["[+40]% Strength <vs [Ranged Battler] units>","[+20]% Strength <vs [Jedi] units> <when defending>"],
+		"unitTypes": ["Jedi"],
+		"column": 30,
+		"row": 2
 	},
+	//Mandalorian
+	{
+		"name": "Beskar Armor",
+		"uniques": ["[+10]% Strength <when defending>","[+25]% Strength <vs [Ranged] units> <when defending>","[+20]% Strength <vs [Jedi] units> <when defending>"],
+		"column": 32,
+		"row": 1
+	},
+	{
+		"name": "Vambrace",
+		"prerequisites": ["Beskar Armor"],
+		"uniques": ["[+50]% Strength <vs [Jedi] units>"],
+		"unitTypes": ["Battler","Ranged Battler"],
+		"column": 32,
+		"row": 2
+	},
+	{
+		"name": "Whistling Birds",
+		"prerequisites": ["Beskar Armor"],
+		"uniques": ["[1] additional attacks per turn"],
+		"unitTypes": ["Battler","Ranged Battler"],
+		"column": 33,
+		"row": 2
+	},
+	//Tactician
+	{
+		"name": "Combat Analysis",
+		"uniques": ["[+5]% Strength bonus for [Military] units within [3] tiles"],
+		"unitTypes": ["Tactician"],
+		"column": 34,
+		"row": 1
+	},
+	{
+		"name": "Extended Movement",
+		"uniques": ["[+1] Movement","[+1] Sight"],
+		"unitTypes": ["Tactician"],
+		"column": 34,
+		"row": 2
+	},
+	{
+		"name": "Field Medics",
+		"uniques": ["All adjacent units heal [+10] HP when healing"],
+		"unitTypes": ["Tactician"],
+		"column": 34,
+		"row": 3
+	},
+	//Belief or policy dependent
+	
+	//Exclusives
 	{
 		"name": "Force Strength",
-		"uniques": ["May capture killed [Armor] units <with [75]% chance>"]
+		"uniques": ["May capture killed [Armor] units <with [100]% chance>","May capture killed [Infantry] units <with [100]% chance>"]
 	},
 	{
 		"name": "Faith in the Force",
@@ -38,7 +683,7 @@
 	},
 	{
 		"name": "Force Jump",
-		"uniques": ["May Paradrop up to [5] tiles from inside friendly territory"]
+		"uniques": ["[+1] Movement","Ignores terrain cost","May Paradrop to [Land] tiles up to [10] tiles away <in [{Friendly} {Land}] tiles>"]
 	},
 	{
 		"name": "Force Rage",
@@ -49,20 +694,45 @@
 		"uniques": ["[+25]% Strength <when defending>"]
 	},
 	{
-		"name": "Force Ghost",
-		"uniques": ["[+50]% Strength <when defending>","[-70]% Strength <when attacking>"]
+		"name": "Force Ghosts",
+		"uniques": ["Free [Force Ghost] appears <upon being defeated> <with [75]% chance>"]
+	},
+	{
+		"name": "Force Dash",
+		"uniques": ["[1] additional attacks per turn"]
+	},
+	{
+		"name": "Battle Meditation",
+		"uniques": ["[+10]% Strength bonus for [All] units within [3] tiles"]
+	},
+	{
+		"name": "Healing Trance",
+		"uniques": ["[+5] HP when healing","All adjacent units heal [+5] HP when healing"]
+	},
+	{
+		"name": "Knowledge",
+		"uniques": ["[+50]% XP gained from combat"]
 	},
 	{
 		"name": "Passion",
-		"uniques": ["Earn [20]% of killed [Military] unit's [Cost] as [Faith]"]
+		"uniques": ["Earn [50]% of killed [Military] unit's [Strength] as [Faith]","Gain [10] [Faith] <upon being defeated>"]
 	},
 	{
 		"name": "Jetpack",
-		"uniques": ["[+1] Movement","Can pass through impassable tiles","Ignores terrain cost","May travel on Water tiles without embarking","Eliminates combat penalty for attacking across a coast","Eliminates combat penalty for attacking over a river","May Paradrop up to [20] tiles from inside friendly territory"]
+		"uniques": ["[+1] Movement","Can pass through impassable tiles","Ignores terrain cost","May travel on Water tiles without embarking","Eliminates combat penalty for attacking across a coast","Eliminates combat penalty for attacking over a river","May Paradrop to [Land] tiles up to [20] tiles away <in [{Friendly} {Land}] tiles>"]
 	},
 	{
 		"name": "Heroism",
 		"uniques": ["Heals [20] damage if it kills a unit","[+15]% Strength bonus for [Military] units within [2] tiles","[+100]% XP gained from combat","Can move after attacking","Uncapturable"]
+	},
+
+	{
+		"name": "Electrostaff",
+		"uniques": ["[+20]% Strength <vs [Infantry] units>","[+30]% Strength <vs [Armor] units>"]
+	},
+	{
+		"name": "Energy Shield",
+		"uniques": ["[+25]% Strength <when defending>"]
 	},
 	//Civ Exclusives
 	{
@@ -87,7 +757,7 @@
 	},
 	{
 		"name": "Force Perception",
-		"uniques": ["Can see invisible [non-air] units","Can see over obstacles"]
+		"uniques": ["Can see invisible [All] units","Can see over obstacles"]
 	},
 	{
 		"name": "Bunkerbuster",
@@ -118,10 +788,6 @@
 		"uniques": ["[+35]% Strength <when attacking>"]
 	},
 	{
-		"name": "Payday",
-		"uniques": ["Earn [100]% of killed [Military] unit's [Cost] as [Gold]"]
-	},
-	{
 		"name": "Defensive Stance",
 		"uniques": ["[+35]% Strength <when defending>"]
 	},
@@ -145,468 +811,17 @@
 		"name": "Force Siphon",
 		"uniques": ["Earn [100]% of killed [Military] unit's [Strength] as [Culture]","Earn [25]% of killed [Military] unit's [Strength] as [Science]"]
 	},
-	//General
+	//Natural wonder
 	{
-		"name": "Heal Instantly",
-		"uniques": ["Heal this unit by [50] HP", "Doing so will consume this opportunity to choose a Promotion"],
-		"unitTypes": ["Recon","Battler","Ranged Battler","Mounted","Tactician","Mech","Siege","Fighter","Bomber","Interceptor","Starship","Jedi"]
+		"name": "Vision Quest",
+		"uniques": ["[+15]% Strength","Gain [1] [Faith] <upon ending a turn in a [Terrain] tile>"]
 	},
-	//Recon
+	//Smuggling Droid fix
 	{
-		"name": "Macrobinoculars",
-		"uniques": ["[+1] Sight"],
-		"unitTypes": ["Recon","Battler","Ranged Battler","Mounted","Mech","Siege"]
-	},
-	{
-		"name": "Scramble",
-		"uniques": ["[+20]% Strength <when defending>"],
-		"unitTypes": ["Recon"]
-	},
-	{
-		"name": "Terrain Adapt",
-		"prerequisites": ["Macrobinoculars"],
-		"uniques": ["[+1] Movement"],
-		"unitTypes": ["Recon"]
-	},
-	{
-		"name": "Setting Camp",
-		"prerequisites": ["Scramble"],
-		"uniques": ["[+15] HP when healing <in [Foreign Land] tiles>"],
-		"unitTypes": ["Recon"]
-	},
-	{
-		"name": "Undercover",
-		"prerequisites": ["Terrain Adapt"],
-		"uniques": ["May enter foreign tiles without open borders"],
-		"unitTypes": ["Recon"]
-	},
-	{
-		"name": "Ambush Squad",
-		"prerequisites": ["Setting Camp"],
-		"uniques": ["[+50]% Strength <when attacking>"],
-		"unitTypes": ["Recon"]
-	},
-	{
-		"name": "Elite Recon",
-		"prerequisites": ["Undercover","Ambush Squad"],
-		"uniques": ["May withdraw before melee ([50]%)"],
-		"unitTypes": ["Recon"]
-	},
-	//Battler
-	{
-		"name": "Frontlines",
-		"uniques": ["[+20]% Strength <vs [Melee] units>"],
-		"unitTypes": ["Battler","Mounted","Mech"]
-	},
-	{
-		"name": "Disruption",
-		"uniques": ["[+20]% Strength <vs [Ranged] units> <when attacking>"],
-		"unitTypes": ["Battler","Mounted"]
-	},
-	{
-		"name": "Thermal Detonator",
-		"prerequisites": ["Frontlines"],
-		"uniques": ["[+30]% Strength <vs [Armor] units> <when defending>"],
-		"unitTypes": ["Battler"]
-	},
-	{
-		"name": "Chokepoint",
-		"prerequisites": ["Disruption"],
-		"uniques": ["[+30]% Strength <when fighting in [Rough terrain] tiles>"],
-		"unitTypes": ["Battler"]
-	},
-	{
-		"name": "Field Supplies",
-		"prerequisites": ["Thermal Detonator"],
-		"uniques": ["[+10] HP when healing"],
-		"unitTypes": ["Battler"]
-	},
-	{
-		"name": "Urban Specialist",
-		"prerequisites": ["Chokepoint"],
-		"uniques": ["[+50]% Strength <vs cities>"],
-		"unitTypes": ["Battler"]
-	},
-	{
-		"name": "Battler Logistics",
-		"prerequisites": ["Field Supplies","Urban Specialist"],
-		"uniques": ["[1] additional attacks per turn"],
-		"unitTypes": ["Battler"]
-	},
-	{
-		"name": "Cover I",
-		"uniques": ["[+25]% Strength <vs [Ranged] units> <when defending>"],
-		"unitTypes": ["Recon","Battler","Mounted","Mech"]
-	},
-	{
-		"name": "Cover II",
-		"prerequisites": ["Cover I"],
-		"uniques": ["[+25]% Strength <vs [Ranged] units> <when defending>"],
-		"unitTypes": ["Recon","Battler","Mounted","Mech"]
-	},
-	//Ranged Battler
-	{
-		"name": "Strike I",
-		"uniques": ["[+15]% Strength <when attacking>"],
-		"unitTypes": ["Ranged Battler","Siege"]
-	},
-	{
-		"name": "Retaliation",
-		"uniques": ["[+25]% Strength <when defending>"],
-		"unitTypes": ["Ranged Battler","Siege"]
-	},
-	{
-		"name": "Strike II",
-		"prerequisites": ["Strike I"],
-		"uniques": ["[+15]% Strength <when attacking>"],
-		"unitTypes": ["Ranged Battler","Siege"]
-	},
-	{
-		"name": "Reinforced Blasters",
-		"prerequisites": ["Retaliation"],
-		"uniques": ["[+25]% Strength <vs [Armor] units> <when attacking>"],
-		"unitTypes": ["Ranged Battler","Siege"]
-	},
-	{
-		"name": "Strike III",
-		"prerequisites": ["Strike II"],
-		"uniques": ["[+15]% Strength <when attacking>"],
-		"unitTypes": ["Ranged Battler","Siege"]
-	},
-	{
-		"name": "Seeker Missiles",
-		"prerequisites": ["Reinforced Blasters"],
-		"uniques": ["Ranged attacks may be performed over obstacles"],
-		"unitTypes": ["Ranged Battler","Siege"]
-	},
-	{
-		"name": "Portable Scanners",
-		"prerequisites": ["Strike III","Reinforced Blasters"],
-		"uniques": ["[+1] Range"],
-		"unitTypes": ["Ranged Battler","Siege"]
-	},
-	{
-		"name": "Cleanup Crew",
-		"uniques": ["[+15]% Strength <vs [Wounded] units>"],
-		"unitTypes": ["Recon","Battler","Ranged Battler","Mounted","Mech","Siege","Fighter","Bomber","Interceptor"]
-	},
-	//Mounted
-	{
-		"name": "Fusion Cutter I",
-		"uniques": ["[+25]% Strength <vs [Armor] units> <when attacking>","[+50]% Strength <vs cities> <when attacking>"],
-		"unitTypes": ["Mounted"]
-	},
-	{
-		"name": "Open Combat",
-		"uniques": ["[+20]% Strength <when fighting in [Open terrain] tiles>"],
-		"unitTypes": ["Mounted"]
-	},
-	{
-		"name": "Fusion Cutter II",
-		"prerequisites": ["Fusion Cutter I"],
-		"uniques": ["[+25]% Strength <vs [Armor] units> <when attacking>","[+50]% Strength <vs cities> <when attacking>"],
-		"unitTypes": ["Mounted"]
-	},
-	{
-		"name": "Turbo Engine",
-		"prerequisites": ["Open Combat"],
-		"uniques": ["[+2] Movement"],
-		"unitTypes": ["Mounted"]
-	},
-	{
-		"name": "Fusion Cutter III",
-		"prerequisites": ["Fusion Cutter II"],
-		"uniques": ["[+25]% Strength <vs [Armor] units> <when attacking>","[+50]% Strength <vs cities> <when attacking>"],
-		"unitTypes": ["Mounted"]
-	},
-	{
-		"name": "Rush Repairs",
-		"prerequisites": ["Turbo Engine"],
-		"uniques": ["[+10] HP when healing <in [Foreign Land] tiles>"],
-		"unitTypes": ["Mounted"]
-	},
-	{
-		"name": "March",
-		"prerequisites": ["Fusion Cutter III","Rush Repairs"],
-		"uniques": ["Unit will heal every turn, even if it performs an action"],
-		"unitTypes": ["Mounted"]
-	},
-	//Tactician	
-	{
-		"name": "Combat Analysis",
-		"uniques": ["[-20]% Strength for enemy [Military] units in adjacent [All] tiles"],
-		"unitTypes": ["Tactician"]
-	},
-	{
-		"name": "Extended Movement",
-		"uniques": ["[+1] Movement","[+1] Sight"],
-		"unitTypes": ["Tactician"]
-	},
-	{
-		"name": "Field Medics",
-		"uniques": ["All adjacent units heal [+10] HP when healing"],
-		"unitTypes": ["Tactician"]
-	},
-	//Mech
-	{
-		"name": "Light Armor",
-		"uniques": ["[+1] Movement"],
-		"unitTypes": ["Mech","Siege"]
-	},
-	{
-		"name": "Reinforced Plating",
-		"uniques": ["[+20]% Strength <when defending>"],
-		"unitTypes": ["Mech","Siege"]
-	},
-	{
-		"name": "Hostile Takeover",
-		"prerequisites": ["Light Armor"],
-		"uniques": ["[+10]% Strength <when attacking>","[+25]% Strength <vs cities>"],
-		"unitTypes": ["Mech"]
-	},
-	{
-		"name": "Air Defense",
-		"prerequisites": ["Reinforced Plating"],
-		"uniques": ["[+25]% Strength <vs [Air] units>"],
-		"unitTypes": ["Mech"]
-	},
-	{
-		"name": "Field Repairs",
-		"prerequisites": ["Hostile Takeover"],
-		"uniques": ["[+15] HP when healing <in [Foreign Land] tiles>"],
-		"unitTypes": ["Mech"]
-	},
-	{
-		"name": "Open Warfare",
-		"prerequisites": ["Air Defense"],
-		"uniques": ["[+1] Movement","[+20]% Strength <when fighting in [Open terrain] tiles>"],
-		"unitTypes": ["Mech"]
-	},
-    {
-		"name": "Blitz",
-		"prerequisites": ["Field Repairs","Open Warfare"],
-		"uniques": ["[1] additional attacks per turn"],
-		"unitTypes": ["Mech"]
-	},
-	{
-		"name": "Raid Supplies",
-		"uniques": ["No movement cost to pillage"],
-		"unitTypes": ["Mech","Battler","Mounted"]
-	},
-	//Siege
-	{
-		"name": "Targeted Strikes",
-		"uniques": ["[+20]% Strength <vs [Infantry] units> <when attacking>"],
-		"unitTypes": ["Siege"]
-	},
-	{
-		"name": "Crew Defenses",
-		"uniques": ["[+20]% Strength <vs [Infantry] units> <when defending>"],
-		"unitTypes": ["Siege"]
-	},
-	{
-		"name": "Dispersion Strike",
-		"prerequisites": ["Targeted Strikes"],
-		"uniques": ["[+20]% Strength <vs [Infantry] units>"],
-		"unitTypes": ["Siege"]
-	},
-	{
-		"name": "Armor Shells",
-		"prerequisites": ["Targeted Strikes"],
-		"uniques": ["[+20]% Strength <vs [Armor] units>","[+20]% Strength <vs cities>"],
-		"unitTypes": ["Siege"]
-	},
-	{
-		"name": "Supply Guard",
-		"prerequisites": ["Dispersion Strike"],
-		"uniques": ["[+10] HP when healing <in [Foreign Land] tiles>"],
-		"unitTypes": ["Siege"]
-	},
-	{
-		"name": "Deploy Flares",
-		"prerequisites": ["Dispersion Strike"],
-		"uniques": ["[+50]% Strength <vs [Air] units> <when defending>"],
-		"unitTypes": ["Siege"]
-	},
-	{
-		"name": "Expertise",
-		"prerequisites": ["Supply Guard","Deploy Flares"],
-		"uniques": ["Can move after attacking"],
-		"unitTypes": ["Siege"]
-	},
-	{
-		"name": "Supply Refill",
-		"prerequisites": ["Dispersion Strike"],
-		"uniques": ["May heal outside of friendly territory","[+10] HP when healing"],
-		"unitTypes": ["Ranged Battler","Mech","Siege"]
-	},
-	//Fighter
-	{
-		"name": "Air Combat I",
-		"uniques": ["[+40]% Damage when intercepting","[+40]% Strength when performing Air Sweep"],
-		"unitTypes": ["Fighter","Interceptor"]
-	},
-	{
-		"name": "Air Perimeter",
-		"uniques": ["[+3] Sight"],
-		"unitTypes": ["Fighter","Bomber","Interceptor"]
-	},
-	{
-		"name": "Air Combat II",
-		"prerequisites": ["Air Combat I"],
-		"uniques": ["[+40]% Damage when intercepting","[+40]% Strength when performing Air Sweep"],
-		"unitTypes": ["Fighter","Interceptor"]
-	},
-	{
-		"name": "Air Raids",
-		"prerequisites": ["Air Perimeter"],
-		"uniques": ["[+50]% Strength <vs [Infantry] units>"],
-		"unitTypes": ["Fighter"]
-	},
-	{
-		"name": "Air Combat III",
-		"prerequisites": ["Air Combat II"],
-		"uniques": ["[+40]% Damage when intercepting","[+40]% Strength when performing Air Sweep"],
-		"unitTypes": ["Fighter","Interceptor"]
-	},
-	{
-		"name": "Air Repair",
-		"prerequisites": ["Air Raids"],
-		"uniques": ["Unit will heal every turn, even if it performs an action"],
-		"unitTypes": ["Fighter"]
-	},
-	{
-		"name": "Sortie",
-		"prerequisites": ["Air Combat III"],
-		"uniques": ["[1] extra interceptions may be made per turn"],
-		"unitTypes": ["Fighter","Interceptor"]
-	},
-	{
-		"name": "Operational Range",
-		"uniques": ["[+1] Range"],
-		"unitTypes": ["Fighter","Bomber","Interceptor"]
-	},
-	//Bomber
-	{
-		"name": "Siege I",
-		"uniques": ["[+50]% Strength <vs cities>"],
-		"unitTypes": ["Bomber"]
-	},
-	{
-		"name": "Heavy Bombs",
-		"prerequisites": ["Air Perimeter"],
-		"uniques": ["[+50]% Strength <vs [Armor] units>"],
-		"unitTypes": ["Bomber","Interceptor"]
-	},
-	{
-		"name": "Siege II",
-		"prerequisites": ["Siege I"],
-		"uniques": ["[+50]% Strength <vs cities>"],
-		"unitTypes": ["Bomber"]
-	},
-	{
-		"name": "Supply Drop",
-		"prerequisites": ["Heavy Bombs"],
-		"uniques": ["Heals [20] damage if it kills a unit"],
-		"unitTypes": ["Bomber","Interceptor"]
-	},
-	{
-		"name": "Logic Strike",
-		"prerequisites": ["Siege II"],
-		"uniques": ["[1] additional attacks per turn"],
-		"unitTypes": ["Bomber"]
-	},
-	{
-		"name": "Evasion",
-		"prerequisites": ["Supply Drop"],
-		"uniques": ["Damage taken from interception reduced by [50]%"],
-		"unitTypes": ["Bomber","Interceptor"]
-	},
-	//Interceptor
-	{
-		"name": "Tactical Deployment",
-		"uniques": ["Can move after attacking"],
-		"unitTypes": ["Interceptor"]
-	},
-	//Starship
-	{
-		"name": "Hyperdrive I",
-		"uniques": ["[+1] Movement"],
-		"unitTypes": ["Starship"]
-	},
-	{
-		"name": "Hyperdrive II",
-		"prerequisites": ["Hyperdrive I"],
-		"uniques": ["[+1] Movement","[+1] Sight"],
-		"unitTypes": ["Starship"]
-	},
-	{
-		"name": "Turrets",
-		"prerequisites": ["Hyperdrive II"],
-		"uniques": ["[+15]% Strength <vs [Military] units>","[+20]% Strength <vs cities>"],
-		"unitTypes": ["Starship"]
-	},
-	{
-		"name": "Flight Deck I",
-		"uniques": ["Can carry [1] extra [Aircraft] units"],
-		"unitTypes": ["Starship"]
-	},
-	{
-		"name": "Flight Deck II",
-		"prerequisites": ["Flight Deck I"],
-		"uniques": ["Can carry [1] extra [Aircraft] units"],
-		"unitTypes": ["Starship"]
-	},
-	{
-		"name": "Air Defenses",
-		"prerequisites": ["Flight Deck II"],
-		"uniques": ["[+15]% Strength <vs [Air] units>","[50]% chance to intercept air attacks"],
-		"unitTypes": ["Starship"]
-	},
-	{
-		"name": "Maintenance Crew",
-		"prerequisites": ["Hyperdrive II"],
-		"uniques": ["Unit will heal every turn, even if it performs an action","May heal outside of friendly territory"],
-		"unitTypes": ["Starship"]
-	},
-	//Jedi
-	{
-		"name": "Force Stamina",
-		"uniques": ["[+20]% Strength <when defending>"],
-		"unitTypes": ["Jedi"]
-	},
-	{
-		"name": "Force Speed",
-		"uniques": ["[+1] Movement"],
-		"unitTypes": ["Jedi"]
-	},
-	{
-		"name": "Force Concentration",
-		"prerequisites": ["Force Stamina"],
-		"uniques": ["[+5] HP when healing","[+10] HP when healing <in [Foreign Land] tiles>"],
-		"unitTypes": ["Jedi"]
-	},
-	{
-		"name": "Mind Trick",
-		"prerequisites": ["Force Speed"],
-		"uniques": ["[-10]% Strength for enemy [Military] units in adjacent [All] tiles"],
-		"unitTypes": ["Jedi"]
-	},
-	{
-		"name": "Force Grip",
-		"prerequisites": ["Force Concentration","Mind Trick"],
-		"uniques": ["[+20]% Strength <vs [Armor] units>","[+20]% Strength <vs [Mounted] units>"],
-		"unitTypes": ["Jedi"]
-	},
-	{
-		"name": "Lightsaber Deflect",
-		"prerequisites": ["Lightsaber","Darksaber"],
-		"uniques": ["[+40]% Strength <vs [Ranged Battler] units> <when defending>","[+20]% Strength <vs [Jedi] units> <when defending>"],
-		"unitTypes": ["Jedi"]
-	},
-	{
-		"name": "Tactical Movement",
-		"uniques": ["Ignores Zone of Control","May withdraw before melee ([75]%)"],
-		"unitTypes": ["Recon","Battler","Ranged Battler","Mounted","Tactician","Mech","Siege","Jedi"]
+		"name": "Terraforming",
+		"uniques": [
+			"Can build [Land] improvements on tiles",
+			"Can build [Water] improvements on tiles"
+		]
 	}
 ]

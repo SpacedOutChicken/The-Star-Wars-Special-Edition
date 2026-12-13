@@ -3,15 +3,14 @@
 	{
 		"name": "Reactor Core",
 		"cost": 1,
-		"uniques": ["Provides [3] [Energy]",
+		"uniques": ["Provides [2] [Energy] <in this city>",
 		"Destroyed when the city is captured",
-		"Only available <after adopting [Clean Energy]>",
-		"Limited to [5] per Civilization"]
+		"Only available <after adopting [Clean Energy]>"]
 	},
 	{
 		"name": "Sith Shrine",
 		"cost": 1,
-		"specialistSlots": {"Cultist": 1},
+		"specialistSlots": {"Acolyte": 1},
 		"cityStrength": 5,
 		"uniqueTo": "The Sith Eternal",
 		"uniques": ["Destroyed when the city is captured"]
@@ -27,13 +26,30 @@
 		"faith": 1,
 		"cityStrength": 4,
 		"cost": 1,
-		"uniques": ["Indicates the capital city","Provides [5] [Energy]","Provides [3] [Carbon]","Provides [2] [Battery]","Provides [1] [Ore]"]
+		"uniques": ["Indicates the capital city","Provides [5] [Energy] <in [All] cities>","Provides [3] [Carbon]","Provides [2] [Charge]","Provides [1] [Ore]","Gain enough Faith for a Pantheon"]
 	},
 	{
 		"name": "Official Annexation",
 	    "cost": 20,
-		"uniques": ["Remove extra unhappiness from annexed cities",
-			"Can only be built [in annexed cities]"]
+		"uniques": ["Removes extra unhappiness from annexed cities",
+		"Can only be built <in [Annexed] cities>",
+		"Destroyed when the city is captured"]
+	},
+	{
+		"name": "Practice Virtue",
+		"cost": 10,
+		"faith": 1,
+		"culture": 2,
+		"uniques": ["Destroyed when the city is captured",
+		"Only available <in cities without a [Practice Will]>"]
+	},
+	{
+		"name": "Practice Will",
+		"cost": 10,
+		"faith": 2,
+		"culture": 1,
+		"uniques": ["Destroyed when the city is captured",
+		"Only available <in cities without a [Practice Virtue]>"]
 	},
 	{
 		"name": "Hunt Food",
@@ -70,11 +86,33 @@
 		"Only available <in cities without a [Trade District]>"]
 	},
 	{
+		"name": "Aqua Harvester",
+		"requiredTech": "Planetary Trade",
+		"food": 1,
+		"production": 1,
+		"uniques": ["[+1 Food] from [Trawler] tiles [in this city]",
+		"Connects trade routes over water",
+		"Must be next to [Coast]",
+		"Destroyed when the city is captured",
+		"Only available <in cities without a [Shipyard]>"]
+	},
+	{
+		"name": "Shipyard",
+		"requiredTech": "Planetary Trade",
+		"food": 1,
+		"production": 1,
+		"uniques": ["[+1 Production] from [Trawler] tiles [in this city]",
+		"Connects trade routes over water",
+		"Must be next to [Coast]",
+		"Destroyed when the city is captured",
+		"Only available <in cities without a [Aqua Harvester]>"]
+	},
+	{
 		"name": "Biotech Focus",
 		"science": 1,
 		"requiredTech": "Studies",
 		"requiredResource": "Energy",
-		"uniques": ["[+1 Science] from [Laboratory] tiles [in this city]",
+		"uniques": ["[+1 Science] from [Command Center] tiles [in this city]",
 		"Destroyed when the city is captured",
 		"Only available <in cities without a [Cybertech Focus]>"]
 	},
@@ -83,7 +121,7 @@
 		"science": 1,
 		"requiredTech": "Studies",
 		"requiredResource": "Energy",
-		"uniques": ["[+1 Food] from [Laboratory] tiles [in this city]",
+		"uniques": ["[+1 Food] from [Command Center] tiles [in this city]",
 		"Destroyed when the city is captured",
 		"Only available <in cities without a [Biotech Focus]>"]
 	},
@@ -111,7 +149,7 @@
 		"production": 1,
 		"requiredTech": "Ranged Troopers",
 		"requiredResource": "Energy",
-		"uniques": ["New [Infantry] units start with [10] Experience [in this city]",
+		"uniques": ["New [Infantry] units start with [10] XP [in this city]",
 		"Destroyed when the city is captured",
 		"Only available <in cities without a [Production Cadets]>"]
 	},
@@ -165,7 +203,7 @@
 		"science": 1,
 		"requiredTech": "Processing",
 		"requiredResource": "Energy",
-		"uniques": ["[+1 Science] from [Laboratory] tiles [in this city]",
+		"uniques": ["[+1 Science] from [Command Center] tiles [in this city]",
 		"Destroyed when the city is captured"]
 	},
 	{
@@ -179,7 +217,7 @@
 	{
 		"name": "Increased Energy",
 		"requiredTech": "Power Cores",
-		"uniques": ["Provides [3] [Energy]",
+		"uniques": ["Provides [3] [Energy] <in this city>",
 		"Destroyed when the city is captured",
 		"Only available <in cities without a [Smart Processor]>"]
 	},
@@ -188,7 +226,7 @@
 		"requiredTech": "Power Cores",
 		"production": 3,
 		"percentStatBonus": {"production": 50},
-		"uniques": ["Provides [1] [Energy]",
+		"uniques": ["Provides [1] [Energy] <in this city>",
 		"Destroyed when the city is captured",
 		"Only available <in cities without a [Increased Energy]>"]
 	},
@@ -224,7 +262,7 @@
 		"name": "Defensive Wall",
 		"requiredTech": "Defensive Buildings",
 		"requiredResource": "Ore",
-		"cityHealth": 15,
+		"cityHealth": 50,
 		"uniques": ["Destroyed when the city is captured",
 		"Only available <in cities without a [Defensive Turrets]>"]
 	},
@@ -233,7 +271,7 @@
 		"production": 1,
 		"requiredTech": "Battle Training",
 		"requiredResource": "Energy",
-		"uniques": ["New [Infantry] units start with [20] Experience [in this city]",
+		"uniques": ["New [Infantry] units start with [20] XP [in this city]",
 		"Destroyed when the city is captured",
 		"Only available <in cities without a [Fast Deployment]>"]
 	},
@@ -263,7 +301,7 @@
 		"requiredTech": "Tacticians",
 		"requiredResource": "Energy",
 		"uniques": ["[+1 Culture, +1 Science] from [War Center] tiles [in this city]",
-		"New [Tactician] units start with [10] Experience [in this city]",
+		"New [Tactician] units start with [10] XP [in this city]",
 		"[+25]% Production when constructing [Civilian] units [in this city]",
 		"Destroyed when the city is captured",
 		"Only available <in cities without a [Military School]>"]
@@ -287,7 +325,7 @@
 	},
 	{
 		"name": "Specialist Facilities",
-		"specialistSlots": {"Supply": 1,"Virtue": 1,"Health": 1},
+		"specialistSlots": {"Supplier": 1,"Instructor": 1,"Healer": 1},
 		"requiredTech": "Specialism",
 		"requiredResource": "Energy",
 		"uniques": ["Destroyed when the city is captured",
@@ -295,7 +333,7 @@
 	},
 	{
 		"name": "Specialist Factory",
-		"specialistSlots": {"Production": 1,"Tech": 1,"Credits": 1},
+		"specialistSlots": {"Producer": 1,"Technician": 1,"Creditor": 1},
 		"requiredTech": "Specialism",
 		"requiredResource": "Energy",
 		"uniques": ["Destroyed when the city is captured",
@@ -313,7 +351,7 @@
 		"name": "Advanced Laboratory",
 		"requiredTech": "Specialism",
 		"requiredResource": "Energy",
-		"uniques": ["[+2 Science] from [Laboratory] tiles [in this city]",
+		"uniques": ["[+2 Science] from [Command Center] tiles [in this city]",
 		"Destroyed when the city is captured"]
 	},
 	{
@@ -340,8 +378,8 @@
 		"requiredResource": "Energy",
 		"uniques": ["[+1 Production] from [Factory] tiles [in this city]",
         "[+15]% Production when constructing [All] units [in this city]",
-		"Provides [1] [Engine]",
-		"Provides [1] [Battery]",
+		"Provides [1] [Fuel]",
+		"Provides [1] [Charge]",
 		"Destroyed when the city is captured",
 		"Only available <in cities without a [Parts Factory]>"]
 	},
@@ -353,14 +391,14 @@
 		"uniques": ["[+1 Production] from [Factory] tiles [in this city]",
         "[+15]% Production when constructing [All] buildings [in this city]",
 		"Destroyed when the city is captured",
-		"Provides [1] [Engine]",
-		"Provides [1] [Battery]",
+		"Provides [1] [Fuel]",
+		"Provides [1] [Charge]",
 		"Only available <in cities without a [Units Factory]>"]
 	},
 	{
 		"name": "Fusion Core",
 		"requiredTech": "Advanced Energy",
-		"uniques": ["Provides [4] [Energy]",
+		"uniques": ["Provides [4] [Energy] <in this city>",
 		"Destroyed when the city is captured",
 		"Only available <in cities without a [Energized Buildings]>"]
 	},
@@ -369,7 +407,7 @@
 		"requiredTech": "Advanced Energy",
 		"production": 3,
 		"percentStatBonus": {"production": 50},
-		"uniques": ["Provides [1] [Energy]",
+		"uniques": ["Provides [1] [Energy] <in this city>",
 		"[+3 Production] [in this city]",
 		"Destroyed when the city is captured",
 		"Only available <in cities without a [Fusion Core]>"]
@@ -388,7 +426,7 @@
 		"faith": 1,
 		"requiredTech": "Temples",
 		"requiredResource": "Energy",
-		"uniques": ["New [Jedi] units start with [15] Experience [in this city]",
+		"uniques": ["New [Jedi] units start with [15] XP [in this city]",
 		"Destroyed when the city is captured",
 		"Only available <in cities without a [Force Understanding]>"]
 	},
@@ -429,7 +467,7 @@
 		"production": 1,
 		"requiredTech": "Advanced Military",
         "requiredResource": "Energy",
-		"uniques": ["New [Infantry] units start with [30] Experience [in this city]",
+		"uniques": ["New [Infantry] units start with [30] XP [in this city]",
 		"Destroyed when the city is captured",
 		"Only available <in cities without a [Squadron Deployment]>"]
 	},
@@ -447,7 +485,7 @@
 		"production": 1,
 		"requiredTech": "Heavy Assault",
 		"requiredResource": "Energy",
-		"uniques": ["New [Armor] units start with [15] Experience [in this city]",
+		"uniques": ["New [Armor] units start with [15] XP [in this city]",
 		"Destroyed when the city is captured",
 		"Only available <in cities without a [Replacing Parts]>"]
 	},
@@ -477,7 +515,7 @@
 		"requiredTech": "Advanced Military",
 		"requiredResource": "Energy",
 		"uniques": ["[+1 Culture, +1 Science] from [War Center] tiles [in this city]",
-		"New [Tactician] units start with [20] Experience [in this city]",
+		"New [Tactician] units start with [20] XP [in this city]",
 		"[+25]% Production when constructing [Civilian] units [in this city]",
 		"Destroyed when the city is captured",
 		"Only available <in cities without a [Tactics Center]>"]
@@ -487,7 +525,7 @@
 		"production": 1,
 		"requiredTech": "Spaceports",
 		"requiredResource": "Energy",
-		"uniques": ["New [Air] units start with [15] Experience [in this city]",
+		"uniques": ["New [Air] units start with [15] XP [in this city]",
 		"Destroyed when the city is captured",
 		"Only available <in cities without a [Manufacture Upgrades]>"]
 	},
@@ -550,7 +588,7 @@
 		"science": 1,
 		"requiredTech": "Optimization",
 		"requiredResource": "Energy",
-		"uniques": ["[+2 Food] from [Laboratory] tiles [in this city]",
+		"uniques": ["[+2 Food] from [Command Center] tiles [in this city]",
 		"Destroyed when the city is captured",
 		"Only available <in cities without a [Optimized Cybertech]>"]
 	},
@@ -559,7 +597,7 @@
 		"science": 1,
 		"requiredTech": "Optimization",
 		"requiredResource": "Energy",
-		"uniques": ["[+2 Science] from [Laboratory] tiles [in this city]",
+		"uniques": ["[+2 Science] from [Command Center] tiles [in this city]",
 		"Destroyed when the city is captured",
 		"Only available <in cities without a [Optimized Biotech]>"]
 	},
@@ -589,8 +627,8 @@
 		"uniques": ["[+2 Production] from [Factory] tiles [in this city]",
         "[+15]% Production when constructing [All] units [in this city]",
 		"Destroyed when the city is captured",
-		"Provides [1] [Engine]",
-		"Provides [1] [Battery]",
+		"Provides [1] [Fuel]",
+		"Provides [1] [Charge]",
 		"Only available <in cities without a [Parts Industry]>"]
 	},
 	{
@@ -601,8 +639,8 @@
 		"uniques": ["[+2 Production] from [Factory] tiles [in this city]",
         "[+15]% Production when constructing [All] buildings [in this city]",
 		"Destroyed when the city is captured",
-		"Provides [1] [Engine]",
-		"Provides [1] [Battery]",
+		"Provides [1] [Fuel]",
+		"Provides [1] [Charge]",
 		"Only available <in cities without a [Units Industry]>"]
 	},
 	{
@@ -622,7 +660,7 @@
 		"requiredTech": "Scanning",
 		"requiredResource": "Energy",
 		"uniques": ["[+2 Culture] from [Radar Dish] tiles [in this city]",
-		"[-50]% Food consumption by specialists [in this city]",
+		"[-50]% Food consumption by [Specialists] [in this city]",
 		"Destroyed when the city is captured",
 		"Only available <in cities without a [Frequency Scanner]>"]
 	},
@@ -647,7 +685,7 @@
 	{
 		"name": "Efficient Energy",
 		"requiredTech": "Fortress",
-		"uniques": ["Provides [5] [Energy]",
+		"uniques": ["Provides [5] [Energy] <in this city>",
 		"Destroyed when the city is captured",
 		"Only available <in cities without a [Powered Assembly]>"]
 	},
@@ -656,9 +694,9 @@
 		"requiredTech": "Fortress",
 		"production": 3,
 		"percentStatBonus": {"production": 50},
-		"uniques": ["Provides [1] [Energy]",
+		"uniques": ["Provides [1] [Energy] <in this city>",
 		"Destroyed when the city is captured",
-		"Only available <in cities without a [Fusion Core]>"]
+		"Only available <in cities without a [Efficient Energy]>"]
 	},
 	{
 		"name": "Force Institution",
@@ -674,7 +712,7 @@
 		"faith": 1,
 		"requiredTech": "The Force",
 		"requiredResource": "Energy",
-		"uniques": ["New [Jedi] units start with [20] Experience [in this city]",
+		"uniques": ["New [Jedi] units start with [20] XP [in this city]",
 		"Destroyed when the city is captured",
 		"Only available <in cities without a [Force Institution]>"]
 	},
@@ -707,7 +745,7 @@
 		"name": "Self-Powering Shield",
 		"requiredTech": "Superconductors",
 		"cityHealth": 15,
-		"uniques": ["Provides [3] [Energy]",
+		"uniques": ["Provides [3] [Energy] <in this city>",
 		"Destroyed when the city is captured",
 		"Only available <in cities without a [Shield Enhancing]>"]
 	},
@@ -716,7 +754,7 @@
 		"production": 1,
 		"requiredTech": "Repeaters",
 	    "requiredResource": "Energy",
-		"uniques": ["New [Infantry] units start with [10] Experience [in this city]",
+		"uniques": ["New [Infantry] units start with [10] XP [in this city]",
 		"[+2 Production] from [Military Base] tiles [in this city]",
 		"Destroyed when the city is captured"]
 	},
@@ -725,7 +763,7 @@
 		"production": 1,
 		"requiredTech": "Repeaters",
 		"requiredResource": "Energy",
-		"uniques": ["New [Armor] units start with [25] Experience [in this city]",
+		"uniques": ["New [Armor] units start with [25] XP [in this city]",
 		"Destroyed when the city is captured",
 		"Only available <in cities without a [Advanced Parts]>"]
 	},
@@ -755,7 +793,7 @@
 		"requiredTech": "Repeaters",
 		"requiredResource": "Energy",
 		"uniques": ["[+1 Culture, +1 Science] from [War Center] tiles [in this city]",
-		"New [Tactician] units start with [30] Experience [in this city]",
+		"All newly-trained [Tactician] units [in this city] receive the [Combat Analysis] promotion",
 		"[+25]% Production when constructing [Civilian] units [in this city]",
 		"Destroyed when the city is captured",
 		"Only available <in cities without a [Warfare Theory]>"]
@@ -765,11 +803,9 @@
 		"production": 1,
 		"requiredTech": "Repeaters",
 		"requiredResource": "Energy",
-		"uniques": ["New [Air] units start with [20] Experience [in this city]",
+		"uniques": ["New [Air] units start with [20] XP [in this city]",
 		"Destroyed when the city is captured",
-		"Only available <in cities without a [Shipyard Station]>",
-		"Only available <in cities without a [Fleet Manufactory]>",
-		"Only available <in cities without a [Orbital Scanner]>"]
+		"Only available <in cities without a [Shipyard Station]>"]
 	},
 	{
 		"name": "Shipyard Station",
@@ -778,9 +814,7 @@
 		"requiredResource": "Energy",
 		"uniques": ["[+50]% Production when constructing [Air] units [in this city]",
 		"Destroyed when the city is captured",
-		"Only available <in cities without a [Advanced Ships]>",
-		"Only available <in cities without a [Fleet Manufactory]>",
-		"Only available <in cities without a [Orbital Scanner]>"]
+		"Only available <in cities without a [Advanced Ships]>"]
 	},
 	{
 		"name": "Fleet Manufactory",
@@ -790,7 +824,7 @@
 		"requiredResource": "Energy",
 		"uniques": ["[+100]% Production when constructing [Starship] units [in this city]",
 		"Destroyed when the city is captured",
-		"Provides [1] [Reactor]",
+		"Provides [1] [Hypermatter]",
 		"Only available <in cities without a [Orbital Scanner]>"]
 	},
 	{
@@ -801,7 +835,7 @@
 		"requiredResource": "Energy",
 		"uniques": ["[+100]% Production when constructing [Orbital Strike] units [in this city]",
 		"Destroyed when the city is captured",
-		"Provides [1] [Reactor]",
+		"Provides [1] [Hypermatter]",
 		"Only available <in cities without a [Fleet Manufactory]>"]
 	},
 	{
@@ -824,7 +858,7 @@
 	},
 	{
 		"name": "Specialist Center",
-		"specialistSlots": {"Supply": 1,"Virtue": 1,"Health": 1},
+		"specialistSlots": {"Supplier": 1,"Instructor": 1,"Healer": 1},
 		"requiredTech": "Optimization",
 		"requiredResource": "Energy",
 		"uniques": ["Destroyed when the city is captured",
@@ -832,7 +866,7 @@
 	},
 	{
 		"name": "Specialist Industry",
-		"specialistSlots": {"Production": 1,"Tech": 1,"Credits": 1},
+		"specialistSlots": {"Producer": 1,"Technician": 1,"Creditor": 1},
 		"requiredTech": "Optimization",
 		"requiredResource": "Energy",
 		"uniques": ["Destroyed when the city is captured",
@@ -920,7 +954,7 @@
 		"requiredTech": "Temples",
 		"culture": 1,
 		"cost": 2400,
-		"uniques": ["Hidden until [4] social policy branches have been completed",
+		"uniques": ["Unavailable <when number of [Completed Policy branches] is less than [4]>",
 		"[+1] population [in all cities]",
 		"[+1 Happiness] [in all cities]",
 		"[+10]% [Faith] [in all cities]",
@@ -932,42 +966,8 @@
 		"isNationalWonder": true,
 		"cost": 1200,
 		"requiredTech": "Orbital Strikes",
-		"uniques": ["Enables construction of Superweapon parts","Triggers a global alert upon completion","Hidden when [Scientific] Victory is disabled"]
+		"uniques": ["Enables construction of Superweapon parts","Triggers a global alert upon completion","Only available <when [Scientific] Victory is enabled>"]
 	},
-	/*
-	{
-        "name": "Supercollider Generator",
-		"isNationalWonder": true,
-		"cost": 600,
-        "uniques": ["Only available <if [Supercollider Blueprints] is constructed>",
-		"Triggers a global alert upon completion",
-		"Hidden when [Scientific] Victory is disabled"]
-    },
-	{
-        "name": "Supercollider Structure",
-		"isNationalWonder": true,
-		"cost": 600,
-        "uniques": ["Only available <if [Supercollider Blueprints] is constructed>",
-		"Triggers a global alert upon completion",
-		"Hidden when [Scientific] Victory is disabled"]
-    },
-	{
-        "name": "Supercollider Core",
-		"isNationalWonder": true,
-		"cost": 600,
-        "uniques": ["Only available <if [Supercollider Blueprints] is constructed>",
-		"Triggers a global alert upon completion",
-		"Hidden when [Scientific] Victory is disabled"]
-    },
-	{
-        "name": "The Supercollider",
-		"isNationalWonder": true,
-		"cost": 2400,
-        "uniques": ["Only available <if [Supercollider Generator] is constructed>",
-		"Only available <if [Supercollider Structure] is constructed>",
-		"Only available <if [Supercollider Core] is constructed>",
-		"Hidden when [Scientific] Victory is disabled"]
-    },*/
 	{
 		"name": "Planetary Senate",
 		"isWonder": true,
@@ -975,8 +975,22 @@
 		"cost": 2400,
 		"culture": 1,
 		"uniques": ["Triggers voting for the Diplomatic Victory",
-		"Hidden when [Diplomatic] Victory is disabled",
+		"Only available <when [Diplomatic] Victory is enabled>",
 		"Triggers a global alert upon build start",
 		"Triggers a global alert upon completion"]
+	},
+	// Natural Wonder related
+	{
+		"name": "Cloning Facility",
+		"isNationalWonder": true,
+		"cost": 600,
+		"requiredTech": "Factories",
+		"food": 2,
+		"production": 10,
+		"percentStatBonus": {"production": 25},
+		"uniques": ["[+1] population [in this city]",
+		"[+1] Unit Supply per [1] population [in this city]",
+		"[+25]% Production when constructing [Infantry] units [in this city]",
+		"Must have an owned [Mount Tantiss] within [5] tiles"]
 	}
 ]

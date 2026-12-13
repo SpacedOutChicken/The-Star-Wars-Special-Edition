@@ -32,13 +32,13 @@
 		"outerColor": [245,245,245],
 		"innerColor": [238,0,0],
 		"favoredReligion": "The Light",
-		"uniqueName": "Return of the Jedi",
+		"uniqueName": "A New Hope",
 		"uniques": ["[+1 Food] from every [Shelter]",
 		"[+1 Culture] from every [Bonus resource]",
 		"[-50]% City-State Influence degradation",
 		"City-State Influence recovers at twice the normal rate",
 		"City-State territory always counts as friendly territory"],
-		"cities": ["Spark Base","Urus Base","Gavin Post","Ahren Base","Damiran Base","Kold Base","Bentom Base","Kyllen Base","Krish Base","Alhan Base","Layne Base","Justan Base"]
+		"cities": ["Spark Post","Urus Post","Gavin Post","Ahren Post","Damiran Post","Kold Post","Bentom Post","Kyllen Post","Krish Post","Alhan Post","Layne Post","Justan Post"]
 	},
 	{
 		"name": "Galactic Empire",
@@ -60,15 +60,14 @@
 		"neutralHello": "...Speak",
 		"hateHello": "I am surprised you still live.",
 
-		"tradeRequest": "It would be unwise for you to enrage my master",
+		"tradeRequest": "It would be unwise for you to enrage my master.",
 
 		"outerColor": [245,245,245],
 		"innerColor": [10,10,10],
 		"favoredReligion": "The Mist",
 		"uniqueName": "Imperial March",
-		"uniques": ["[+1 Science] from every [Extractor]",
-		"[+1 Science] from every [Strategic resource]",
-		"+30% Strength when fighting City-State units and cities"],
+		"uniques": ["[+2 Science] from every [Strategic resource]",
+		"[+30]% Strength <vs [City-States]>"],
 		"cities": ["Vos Complex","Dismon Complex","Damiron Complex","Alixer Complex","Daln Complex","Llona Complex","Malca Complex","Blackfall Complex","Tex Complex","Gaphol Complex","Thusaad Complex","Ekog Complex"]
 	},
 	{
@@ -96,8 +95,7 @@
 		"innerColor": [255,255,255],
 		"favoredReligion": "The Wind",
 		"uniqueName": "Criminal Underworld",
-		"uniques": ["[+2 Gold] from every [Trade Point]",
-		"[+2 Gold] from every [Luxury resource]",
+		"uniques": ["[+4 Gold] from every [Luxury resource]",
 		"When conquering an encampment, earn [25] Gold and recruit a Barbarian unit <with [67]% chance>"],
 		"cities": ["Etrephim Camp","Koat Camp","Vey Camp","Musc Camp","Strem Camp","Matzen Camp","Blaike Camp","Aylan Camp","Bleak Camp","Craix Camp","Khal Camp","Datrull Camp"]
 	},
@@ -129,7 +127,7 @@
 		"uniques": ["[+1 Food] [in all cities]",
 		"[+20]% Strength <for [Infantry] units> <vs [Infantry] units>",
 		"[+40]% Production when constructing [Jedi] units [in all cities]",
-		"Can spend Gold to annex or puppet a City-State that has been your ally for [5] turns."],
+		"Can spend Gold to annex or puppet a City-State that has been your Ally for [5] turns"],
 		"cities": ["Silah District","Alryn District","Malk District","Thadd District","Adley District","Arol District","Ralth District","Malluk District","Rackham District","Prak District","Bentzen District","Kynon District"]
 	},
 	{
@@ -170,16 +168,16 @@
 		"startBias": ["Plains"],
 		"preferredVictoryType": "Cultural",
 
-		"startIntroPart1": "For many years, order have we known. Order have we preserved. Defenders we are, but Peacekeepers, above all.",
-		"startIntroPart2": "Our legacy, this it. That, is your responsibility. From now on, carry it you must.",
+		"startIntroPart1": "For many years, order have we known. Order have we preserved. Defenders we are, but peacekeepers, above all.",
+		"startIntroPart2": "Our legacy, this is. That is your responsibility. From now on, carry it you must.",
 
-		"declaringWar": "A shame this is. To War we must go.",
-		"attacked": "Regrettable this is, Wars not make one great.",
-		"defeated": "Although defeated, in the force we will live on.",
+		"declaringWar": "A shame this is. To war we must go.",
+		"attacked": "Regrettable this is, wars not make one great.",
+		"defeated": "Although defeated, in the Force we will live on.",
 		"introduction": "Judge me by my size, do you?",
 
-		"neutralHello": "May the force be with you.",
-		"hateHello": "To tipped Scales upsetting the balance leads",
+		"neutralHello": "May the Force be with you.",
+		"hateHello": "To tipped scales upsetting the balance leads",
 
 		"tradeRequest": "A trade, offer we have.",
 
@@ -189,8 +187,8 @@
 		"favoredReligion": "The Light",
 		"uniqueName": "Wonders of the Force",
 		"uniques": ["[+1 Faith] [in all cities]",
-		"Starts with [Outposts]",
-		"Provides [2] [Nova]"],
+		"Starts with [Research]",
+		"Provides [2] [Kyber]"],
 		"cities": ["Wardy Monastery","Carte Monastery","Arall Monastery","Rezal Monastery","Molos Monastery","Utwin Monastery","Alnol Monastery","D'Kroll Monastery","Celn Monastery","Hati Monastery","Gornall Monastery","Billa Monastery"]
 	},
 	{
@@ -199,7 +197,7 @@
 		"adjective": ["Resistance"],
 		"style": "Resistance",
 		"startBias": ["Grassland"],
-		"preferredVictoryType": "Cultural",
+		"preferredVictoryType": "Diplomatic",
 
 		"startIntroPart1": "For years, I thought I was nobody, from nowhere. With no purpose on this world. But I had great masters who taught me it doesn't matter where you come from.",
 		"startIntroPart2": "All that matters is that you stay, and you fight.",
@@ -218,12 +216,14 @@
 		"innerColor": [245,245,245],
 		"favoredReligion": "The Presence",
 		"uniqueName": "Legacy of the Heirs",
-		"uniques": ["[+1 Culture] from every [Shelter]",
-		"[+30]% Production when constructing [Air] units [in all cities]",
-		"[+20]% Strength <for [Military] units> <when fighting in [Friendly Land] tiles>",
+		"uniques": ["[+20]% Strength <for [Military] units> <when fighting in [Friendly Land] tiles>",
+		"Military Units gifted from City-States start with [+10] XP",
 		"[+50]% [Food] from City-States",
 		"[+50]% [Culture] from City-States",
-		"[+50]% [Faith] from City-States"],
+		"[+50]% [Faith] from City-States",
+		"[+50]% [Science] from City-States",
+		"[+50]% [Production] from City-States",
+		"[+50]% [Happiness] from City-States"],
 		"cities": ["Velli Base","Allon Base","Garall Base","Ulwin Base","Rallnall Base","Dolles Base","Tales Base","Sheelo Base","Calcis Base","Qually Base","Dolles Base","Tlisha Base"]
 	},
 	{
@@ -283,8 +283,8 @@
 		"uniqueName": "The Final Order",
 		"uniques": ["Gain a free [Sith Shrine] [in all cities]",
 		"[+1 Faith] from every specialist [in all cities]",
-		"Provides [2] [Nova]"],
-		"cities": ["Aclidraut Camp","Wechell Camp","Aklal Camp","Anell Camp","Xolox Camp","Vorall Camp","Sturm Camp","Bynall Camp","Eball Camp","Vallon Camp","Ifdrill Camp","Morill Camp"]
+		"Provides [2] [Kyber]"],
+		"cities": ["Aclidraut Cell","Wechell Cell","Aklal Cell","Anell Cell","Xolox Cell","Vorall Cell","Sturm Cell","Bynall Cell","Eball Cell","Vallon Cell","Ifdrill Cell","Morill Cell"]
 	},
 	{
 		"name": "Mandalorians",
@@ -310,12 +310,12 @@
 		"outerColor": [3,115,86],
 		"innerColor": [255,184,33],
 		"favoredReligion": "The Way",
-		"uniqueName": "The Path of Mandalore",
-		"uniques": ["Damage is ignored when determining unit Strength",
+		"uniqueName": "Way of the Mandalore",
+		"uniques": ["No damage penalty for wounded units",
+		"May buy [Military] units with [Faith] for [2] times their normal Production cost <after enhancing a religion>",
 		"[+1 Faith, +1 Culture] from every [Beskar]",
-		"Military Units gifted from City-States start with [+10] XP",
-		"Double quantity of [Ore] produced"],
-		"cities": ["Mandalore Base","Concord Dawn Base","Gargon Base","Glavis Base","Kalevala Base","Krownest Base","Concordia Base","Nevarro Base","Ordo Base","Vlemoth Base"]
+		"[+100]% [Carbon] resource production"],
+		"cities": ["Mandalore Covert","Concord Dawn Covert","Gargon Covert","Glavis Covert","Carlac Covert","Kalevala Covert","Krownest Covert","Concordia Covert","Nevarro Covert","Ordo Covert","Vlemoth Covert","Zanbar Covert","Mudhorn Covert"]
 	},
 	//City-States
 	{
@@ -330,6 +330,19 @@
 		"outerColor": [47, 47, 47],
 		"innerColor": [197, 55, 222],
 		"cities": ["Cloud City"]
+	},
+
+	{
+		"name": "New Vertica",
+		"adjective": ["New Vertican"],
+		"cityStateType": "Economic",
+
+		"declaringWar": "You leave us no choice. War it must be.",
+		"attacked": "Very well, this shall not be forgotten.",
+		"defeated": "We gained independence once. We will gain it again.",
+		"outerColor": [47, 47, 47],
+		"innerColor": [197, 55, 222],
+		"cities": ["New Vertica"]
 	},
 
 	{
@@ -359,6 +372,19 @@
 	},
 
 	{
+		"name": "Pau City",
+		"adjective": ["Pau"],
+		"cityStateType": "Industrial",
+
+		"declaringWar": "You leave us no choice. War it must be.",
+		"attacked": "Very well, this shall not be forgotten.",
+		"defeated": "Perhaps, in another world, we could have been friends...",
+		"outerColor": [47, 47, 47],
+		"innerColor": [222, 116, 55],
+		"cities": ["Pau City"]
+	},
+
+	{
 		"name": "Guardians of the Whills",
 		"adjective": ["Whills"],
 		"cityStateType": "Attuned",
@@ -370,6 +396,19 @@
 		"outerColor": [47, 47, 47],
 		"innerColor": [55, 200, 222],
 		"cities": ["Guardians of the Whills"]
+	},
+
+	{
+		"name": "The Ascendant",
+		"adjective": ["Ascendant"],
+		"cityStateType": "Attuned",
+
+		"declaringWar": "You leave us no choice. War it must be.",
+		"attacked": "Very well, this shall not be forgotten.",
+		"defeated": "We preserve this moment here before you kill us all.",
+		"outerColor": [47, 47, 47],
+		"innerColor": [55, 200, 222],
+		"cities": ["The Ascendant"]
 	},
 
 	{
@@ -387,6 +426,20 @@
 	},
 
 	{
+		"name": "Otoh Gunga",
+		"adjective": ["Gungan"],
+		"cityStateType": "Logistical",
+		"startBias": ["Coast"],
+
+		"declaringWar": "Yousa in big dudu this time.",
+		"attacked": "How wude!",
+		"defeated": "You tink you so smarty den us-ens. You tink you brains so big.",
+		"outerColor": [47, 47, 47],
+		"innerColor": [114, 222, 55],
+		"cities": ["Otoh Gunga"]
+	},
+
+	{
 		"name": "Society for All Sentients",
 		"adjective": ["Society-Sentient"],
 		"cityStateType": "Virtuous",
@@ -400,6 +453,19 @@
 	},
 
 	{
+		"name": "Asphodar 3",
+		"adjective": ["Asphodar"],
+		"cityStateType": "Virtuous",
+
+		"declaringWar": "You leave us no choice. War it must be.",
+		"attacked": "Very well, this shall not be forgotten.",
+		"defeated": "They will write songs of this.... pray that they shall be in your favor.",
+		"outerColor": [47, 47, 47],
+		"innerColor": [197, 55, 222],
+		"cities": ["Asphodar 3"]
+	},
+
+	{
 		"name": "Techno Union",
 		"adjective": ["Techno Union"],
 		"cityStateType": "Scientific",
@@ -410,6 +476,19 @@
 		"outerColor": [47, 47, 47],
 		"innerColor": [65, 129, 210],
 		"cities": ["Techno Union"]
+	},
+
+	{
+		"name": "Ast Kikorie",
+		"adjective": ["Ast Kikorie"],
+		"cityStateType": "Scientific",
+
+		"declaringWar": "You have revealed your purposes a bit too early, my friend...",
+		"attacked": "Very well, this shall not be forgotten.",
+		"defeated": "A wrong calculation, on my part.",
+		"outerColor": [47, 47, 47],
+		"innerColor": [65, 129, 210],
+		"cities": ["Ast Kikorie"]
 	},
 
 	//Barbarians

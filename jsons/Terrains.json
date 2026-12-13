@@ -11,9 +11,12 @@
 		"type": "Water",
 		"movementCost": 1,
 		"RGB": [1,91,231],
-		"uniques": ["[+2] to Fertility for Map Generation",
-					"Considered [Desirable] when determining start locations <on water maps>",
-					"Every [60] tiles with this terrain will receive a major deposit of a strategic resource."]
+		"uniques": [
+			"[+2] to Fertility for Map Generation",
+			"Coastal Water",
+			"Considered [Desirable] when determining start locations <on water maps>",
+			"Every [60] tiles with this terrain will receive a major deposit of a strategic resource."
+		]
 	},
 	{
 		"name": "Grassland",
@@ -162,12 +165,11 @@
 		"type": "TerrainFeature",
 		"movementCost": 2,
 		"overrideStats": true,
-		"unbuildable": true,
 		"defenceBonus": 0.25,
 		"occursOn": ["Tundra","Plains","Grassland","Hill"],
 		"uniques": ["Rough terrain", "Vegetation",
+			"[25]% Chance to be destroyed by nukes",
 					"Blocks line-of-sight from tiles at same elevation",
-					"[25]% Chance to be destroyed by nukes",
 					"A Region is formed with at least [30]% [Forest] tiles, with priority [3]",
 					"A Region is formed with at least [35]% [Forest] tiles and [Jungle] tiles, with priority [3]",
 					"A Region can not contain more [Jungle] tiles than [Forest] tiles",
@@ -182,7 +184,6 @@
 		"type": "TerrainFeature",
 		"movementCost": 2,
 		"overrideStats": true,
-		"unbuildable": true,
 		"defenceBonus": 0.25,
 		"occursOn": ["Plains","Grassland"],
 		"uniques": [
@@ -206,8 +207,9 @@
 		"defenceBonus": -0.15,
 		"occursOn": ["Grassland"],
 		"uniques": ["Rare feature",
-					"[-2] to Fertility for Map Generation",
-					"Every [9] tiles with this terrain will receive a major deposit of a strategic resource."]
+			"[25]% Chance to be destroyed by nukes",
+			"[-2] to Fertility for Map Generation",
+			"Every [9] tiles with this terrain will receive a major deposit of a strategic resource."]
 	},
 	{
 		"name": "Fallout",
@@ -230,6 +232,7 @@
 		"occursOn": ["Plains","Grassland","Desert","Tundra","Snow"],
 		"uniques": [
 			"Rare feature",
+			"Only [Power Core] improvements may be built on this tile",
 			"Rough terrain",
 			"Units ending their turn on this terrain take [5] damage"
 		]
@@ -256,14 +259,19 @@
 		"impassable": true,
 		"unbuildable": true,
 		"uniques": ["Must be adjacent to [1] to [6] [Hill] tiles"],
-		"weight": 10
+		"weight": 10,
+		"civilopediaText": [
+			{
+				"text": "The remains of an ancient temple with a powerful connection to the Force lie here."
+			}
+		]
 	},
 	{
 		"name": "Great Pit of Carkoon",
 		"type": "NaturalWonder",
 		"science": 5,
 		"occursOn": ["Desert"],
-		"uniques": ["Must be adjacent to [1] to [6] [Desert] tiles","Units ending their turn on this terrain take [100] damage",],
+		"uniques": ["Must be adjacent to [1] to [6] [Desert] tiles","Units ending their turn on this terrain take [100] damage"],
 		"turnsInto": "Desert",
 		"impassable": true,
 		"unbuildable": true,
@@ -281,10 +289,34 @@
 		"culture": 2,
 		"occursOn": ["Grassland"],
 		"uniques": ["Must be adjacent to [1] to [6] [Grassland] tiles",
-		"Neighboring tiles will convert to [Grassland]"],
+		"Neighboring tiles will convert to [Grassland]",
+		"Grants [Vision Quest] ([strength and faith bonus]) to adjacent [{Military} {Land}] units for the rest of the game"],
 		"turnsInto": "Grassland",
 		"impassable": true,
 		"unbuildable": true,
-		"weight": 10
+		"weight": 10,
+		"civilopediaText": [
+			{
+				"text": "The cave within this swamp contains a powerful Dark Side vergence. Those who enter it experience powerful visions."
+			}
+		]
 	},
+	{
+		"name": "Mount Tantiss",
+		"type": "NaturalWonder",
+		"food": 2,
+		"production": 6,
+		"overrideStats": true,
+		"occursOn": ["Plains","Grassland","Tundra","Snow"],
+		"turnsInto": "Mountain",
+		"impassable": true,
+		"unbuildable": true,
+		"uniques": ["Must be adjacent to [1] to [6] [Hill] tiles"],
+		"weight": 10,
+		"civilopediaText": [
+			{
+				"text": "This mountain was the perfect location for the empire to establish its new cloning facilities."
+			}
+		]
+	}
 ]

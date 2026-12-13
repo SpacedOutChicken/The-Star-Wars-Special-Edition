@@ -1,53 +1,7 @@
-# Star Wars Pack
+# The Star Wars: Special Edition
 
-Credit List:
+Based on original work by [Sullien](https://github.com/Sullien/), archived [here](https://github.com/EmperorPinguin/The-Star-Wars-2022-06-19) by [EmperorPinguin](https://github.com/EmperorPinguin)
 
--Sprite Inspiration
+## A long time ago, in a galaxy far, far away...
 
-Master of Monsters(Genesis version)
-
-Star Wars Galactic Battlegrounds
-
-Star Wars Empire At War
-
-Star Wars (NES)
-
-Star Wars: Empire Strikes Back(SNES)
-
-Star Wars: Yoda Stories
-
-Star Wars: Episode 3 (GBA)
-
-Breath of Fire II
-
-Scorpius B-Type
-
--Base Tileset Aesthetic
-
-Elite Command by Chris Vincent(Cvincent/ Grass, Mountain and Plain tiles derived of his work)
-
--Logos
-
-The Noun Project
-
-Ananth
-
-Maxim Kulikov
-
-Vectors Market
-
-Izwar Muis
-
-Bricklay
-
-Sameleh
-
-Smallike
-
-Iconmark
-
-Disney
-
-Wikimedia Commons
-
-Lucasart
+You are the leader of a small group of colonists, sent on behalf of your faction to stake your claim on an uncharted planet. You must grow your settlements, defend your people from roving pirates, and battle with other factions for supremacy on this world. Will you conquer all before you, or secure victory through diplomacy, or achieve harmony with the Force? The choice is yours.

@@ -28,7 +28,7 @@
 	{
         "name": "Strength through Passion",
         "type": "Pantheon",
-        "uniques": ["[Jedi] units gain the [Passion] promotion"]
+        "uniques": ["All newly-trained [Jedi] units [in cities following this religion] receive the [Passion] promotion"]
     },
 	{
         "name": "Studies of the Force",
@@ -54,14 +54,19 @@
         "name": "Resignated Talent",
         "type": "Pantheon",
         "uniques": ["[+2 Gold] from every [Force Temple]"]
-    }
-	
-	///////////////////////////////////////// Founder beliefs /////////////////////////////////////////
+    },
     {
         "name": "First Practicioners",
         "type": "Pantheon",
-        "uniques": ["[+2 Culture] from every [Force Temple]","[+2 Culture] from [Nova] tiles [in cities following this religion]"]
+        "uniques": ["[+2 Culture] from every [Force Temple]","[+2 Culture] from [Kyber] tiles [in cities following this religion]"]
     },
+    {
+        "name": "Sacrificial Fire",
+        "type": "Pantheon",
+        "uniques": ["Earn [100]% of [Military] unit's [Strength] as [Faith] when killed within 4 tiles of a city following this religion"]
+    },
+
+	///////////////////////////////////////// Founder beliefs /////////////////////////////////////////
 	{
         "name": "Preservers of Knowledge",
         "type": "Founder",
@@ -90,12 +95,12 @@
 	{
         "name": "Shadow Guidance",
         "type": "Founder",
-        "uniques": ["[+1 Faith] from all [Production] buildings","[+1 Faith] from all [Science] buildings",]
+        "uniques": ["[+1 Faith] from all [Production] buildings","[+1 Faith] from all [Science] buildings"]
     },
 	{
         "name": "Lore Searchers",
         "type": "Founder",
-        "uniques": ["[+1 Faith] from every [Command Center]","[+1 Faith] from every [Laboratory]","[+1 Faith] from every [Outpost]"]
+        "uniques": ["[+1 Faith] from every [Command Center]","[+1 Faith] from every [Outpost]"]
     },
 	{
         "name": "Heroes Arise",
@@ -118,7 +123,7 @@
 	{
         "name": "Wonder Mineral",
         "type": "Follower",
-        "uniques": ["[+1 Food, +1 Happiness] from every [Nova]"]
+        "uniques": ["[+1 Food, +1 Happiness] from every [Kyber]"]
     },
 	{
         "name": "Order Librarians",
@@ -167,9 +172,9 @@
     },
 	///////////////////////////////////////// Enhancer beliefs //////////////////////////////////////////
     {
-        "name": "No Death, only the Force",
+        "name": "No Death, Only the Force",
         "type": "Enhancer",
-        "uniques": ["May buy [Force Ghost] units for [400] [Faith] [in all cities in which the majority religion is an enhanced religion] at an increasing price ([50])"]
+        "uniques": ["[Jedi] units gain the [Force Ghosts] promotion"]
     },
 	{
         "name": "Freedom through Victory",
@@ -177,7 +182,7 @@
         "uniques": ["[Jedi] units gain the [Force Drain] promotion"]
     },
 	{
-        "name": "Force Jump",
+        "name": "Force Leap",
         "type": "Enhancer",
         "uniques": ["[Jedi] units gain the [Force Jump] promotion"]
     },
@@ -187,14 +192,33 @@
         "uniques": ["[Jedi] units gain the [First Strike] promotion"]
     },
 	{
-        "name": "Force Rage",
+        "name": "Force Fury",
         "type": "Enhancer",
         "uniques": ["[Jedi] units gain the [Force Rage] promotion"]
     },
 	{
-        "name": "Force Barrier",
+        "name": "Force Barriers",
         "type": "Enhancer",
         "uniques": ["[Jedi] units gain the [Force Barrier] promotion"]
+    },
+    {
+        "name": "Force Sprint",
+        "type": "Enhancer",
+        "uniques": ["[Jedi] units gain the [Force Dash] promotion"]
+    },
+    {
+        "name": "Battle Meditations",
+        "type": "Enhancer",
+        "uniques": ["[Jedi] units gain the [Battle Meditation] promotion"]
+    },
+    {
+        "name": "Force Cure",
+        "type": "Enhancer",
+        "uniques": ["[Jedi] units gain the [Healing Trance] promotion"]
+    },
+    {
+        "name": "No Ignorance, Only Knowledge",
+        "type": "Enhancer",
+        "uniques": ["[Jedi] units gain the [Knowledge] promotion"]
     }
-	
 ]

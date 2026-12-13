@@ -1,0 +1,2421 @@
+
+Tileset.png
+size: 2048, 512
+format: RGBA8888
+filter: MipMapLinearLinear, MipMapLinearLinear
+repeat: none
+TileSets/FantasyHex/Borders/ConcaveConvexInner
+  rotate: false
+  xy: 132, 464
+  size: 100, 43
+  orig: 100, 43
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Borders/ConcaveConvexOuter
+  rotate: false
+  xy: 4, 320
+  size: 100, 43
+  orig: 100, 43
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Borders/ConcaveInner
+  rotate: false
+  xy: 132, 413
+  size: 100, 43
+  orig: 100, 43
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Borders/ConcaveOuter
+  rotate: false
+  xy: 240, 464
+  size: 100, 43
+  orig: 100, 43
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Borders/ConvexConcaveInner
+  rotate: false
+  xy: 4, 269
+  size: 100, 43
+  orig: 100, 43
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Borders/ConvexConcaveOuter
+  rotate: false
+  xy: 240, 413
+  size: 100, 43
+  orig: 100, 43
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Borders/ConvexInner
+  rotate: false
+  xy: 348, 464
+  size: 100, 43
+  orig: 100, 43
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Borders/ConvexOuter
+  rotate: false
+  xy: 4, 218
+  size: 100, 43
+  orig: 100, 43
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/CrosshatchHexagon
+  rotate: false
+  xy: 1516, 193
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Hexagon
+  rotate: false
+  xy: 1796, 229
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/HexagonGrid
+  rotate: false
+  xy: 1796, 193
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Railroad
+  rotate: false
+  xy: 4, 443
+  size: 120, 64
+  orig: 120, 64
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Road
+  rotate: false
+  xy: 4, 371
+  size: 120, 64
+  orig: 120, 64
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Barbarian encampment
+  rotate: false
+  xy: 4, 4
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Carbon
+  rotate: false
+  xy: 132, 77
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Carbon+Hill
+  rotate: false
+  xy: 1476, 229
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Cave of Evil
+  rotate: false
+  xy: 1420, 129
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/City center
+  rotate: false
+  xy: 172, 77
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/City ruins
+  rotate: false
+  xy: 1476, 193
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Coast
+  rotate: false
+  xy: 1516, 229
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Command Center
+  rotate: false
+  xy: 212, 77
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Desert
+  rotate: false
+  xy: 1556, 229
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Enhanced Shelter
+  rotate: false
+  xy: 1596, 229
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Enhanced Trade Point
+  rotate: false
+  xy: 292, 77
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Extractor
+  rotate: false
+  xy: 1596, 193
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Extractor+Carbon
+  rotate: false
+  xy: 1636, 229
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Extractor+Charge
+  rotate: false
+  xy: 332, 77
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Extractor+Fuel
+  rotate: false
+  xy: 1636, 193
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Extractor+Ore
+  rotate: false
+  xy: 1676, 229
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Factory
+  rotate: false
+  xy: 372, 77
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Fallout
+  rotate: false
+  xy: 412, 78
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Fissure
+  rotate: false
+  xy: 1676, 193
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Force Monastery
+  rotate: false
+  xy: 1716, 229
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Force Temple
+  rotate: false
+  xy: 452, 78
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Forest
+  rotate: false
+  xy: 1716, 193
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Grassland
+  rotate: false
+  xy: 1756, 229
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Great Pit of Carkoon
+  rotate: false
+  xy: 1756, 193
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Hill
+  rotate: false
+  xy: 1836, 229
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Hill+Forest
+  rotate: false
+  xy: 1836, 193
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Hill+Jungle
+  rotate: false
+  xy: 1876, 229
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Ice
+  rotate: false
+  xy: 1876, 193
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Jungle
+  rotate: false
+  xy: 1916, 229
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Kyber
+  rotate: false
+  xy: 1916, 193
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Kyber+Hill
+  rotate: false
+  xy: 1956, 229
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Laboratory
+  rotate: false
+  xy: 1956, 193
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Lakes
+  rotate: false
+  xy: 1476, 157
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Mech Complex
+  rotate: false
+  xy: 1516, 157
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Megalith
+  rotate: false
+  xy: 1556, 157
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Military Base
+  rotate: false
+  xy: 1596, 157
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Mount Tantiss
+  rotate: false
+  xy: 1636, 157
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Mountain
+  rotate: false
+  xy: 1676, 157
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Ocean
+  rotate: false
+  xy: 1716, 157
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Ore
+  rotate: false
+  xy: 1756, 157
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Ore+Hill
+  rotate: false
+  xy: 1796, 157
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Outpost
+  rotate: false
+  xy: 1836, 157
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Plains
+  rotate: false
+  xy: 1876, 157
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Power Core
+  rotate: false
+  xy: 1916, 157
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Radar Dish
+  rotate: false
+  xy: 1956, 157
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/River-Bottom
+  rotate: false
+  xy: 492, 78
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/River-BottomLeft
+  rotate: false
+  xy: 532, 79
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/River-BottomRight
+  rotate: false
+  xy: 572, 79
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Shelter
+  rotate: false
+  xy: 612, 79
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Shelter+Bonus
+  rotate: false
+  xy: 652, 79
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Shield Generator
+  rotate: false
+  xy: 692, 79
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Snow
+  rotate: false
+  xy: 732, 79
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Spaceport
+  rotate: false
+  xy: 772, 79
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Supply drop
+  rotate: false
+  xy: 812, 79
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Supply drop - Copy
+  rotate: false
+  xy: 812, 79
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Supply drop+Hill
+  rotate: false
+  xy: 812, 79
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Supply drop2
+  rotate: false
+  xy: 812, 79
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Supply drop+Desert
+  rotate: false
+  xy: 852, 79
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Supply drop+Grassland
+  rotate: false
+  xy: 892, 79
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Supply drop+Tundra
+  rotate: false
+  xy: 932, 79
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Swamp
+  rotate: false
+  xy: 972, 79
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Trade Point
+  rotate: false
+  xy: 1012, 79
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Trawler
+  rotate: false
+  xy: 1052, 79
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Tundra
+  rotate: false
+  xy: 1092, 79
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Tundra+Forest
+  rotate: false
+  xy: 1132, 79
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Tundra+Hill+Forest
+  rotate: false
+  xy: 1172, 79
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/War Center
+  rotate: false
+  xy: 1212, 79
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/AAT
+  rotate: false
+  xy: 348, 414
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/ARC-170
+  rotate: false
+  xy: 456, 465
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/AT-AT
+  rotate: false
+  xy: 4, 40
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/AT-M6
+  rotate: false
+  xy: 512, 465
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/AT-ST
+  rotate: false
+  xy: 568, 465
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/AT-TE
+  rotate: false
+  xy: 624, 465
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Advanced Anti-Air
+  rotate: false
+  xy: 680, 465
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Advanced Bomber
+  rotate: false
+  xy: 736, 465
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Advanced Destroyer
+  rotate: false
+  xy: 792, 465
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Advanced Fighter
+  rotate: false
+  xy: 848, 465
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Advanced Interceptor
+  rotate: false
+  xy: 904, 465
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Advanced Mech
+  rotate: false
+  xy: 960, 465
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Advanced Mounted
+  rotate: false
+  xy: 1016, 465
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Advanced Mounted-FO
+  rotate: false
+  xy: 1072, 465
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Advanced Mounted-Imperial
+  rotate: false
+  xy: 1128, 465
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Advanced Mounted-Separatist
+  rotate: false
+  xy: 1184, 465
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Advanced Trooper
+  rotate: false
+  xy: 1240, 465
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Advanced Trooper-FO
+  rotate: false
+  xy: 1296, 465
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Advanced Trooper-Imperial
+  rotate: false
+  xy: 1352, 465
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Advanced Trooper-Mandalorian
+  rotate: false
+  xy: 1408, 465
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Advanced Trooper-Rebel
+  rotate: false
+  xy: 1464, 465
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Advanced Trooper-Republic
+  rotate: false
+  xy: 1520, 465
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Advanced Trooper-Resistance
+  rotate: false
+  xy: 1576, 465
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Advanced Trooper-Separatist
+  rotate: false
+  xy: 1632, 465
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Advanced Trooper-Smuggler
+  rotate: false
+  xy: 1688, 465
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Advanced X-Wing
+  rotate: false
+  xy: 1744, 465
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Advanced Y-Wing
+  rotate: false
+  xy: 1800, 465
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Anti-Air
+  rotate: false
+  xy: 1856, 465
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Artillery
+  rotate: false
+  xy: 1912, 465
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Assault Liner
+  rotate: false
+  xy: 1968, 465
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Assault Tank
+  rotate: false
+  xy: 404, 414
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/B2-Super Droid
+  rotate: false
+  xy: 460, 415
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Battle Trooper
+  rotate: false
+  xy: 516, 415
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Battle Trooper-FO
+  rotate: false
+  xy: 572, 415
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Battle Trooper-Imperial
+  rotate: false
+  xy: 628, 415
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Battle Trooper-Mandalorian
+  rotate: false
+  xy: 684, 415
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Battle Trooper-Rebel
+  rotate: false
+  xy: 740, 415
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Battle Trooper-Republic
+  rotate: false
+  xy: 796, 415
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Battle Trooper-Resistance
+  rotate: false
+  xy: 852, 415
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Battle Trooper-Separatist
+  rotate: false
+  xy: 908, 415
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Battle Trooper-Smuggler
+  rotate: false
+  xy: 964, 415
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Boba Fett
+  rotate: false
+  xy: 1020, 415
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Bounty Hunter
+  rotate: false
+  xy: 1076, 415
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Builder
+  rotate: false
+  xy: 1132, 415
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Bunkerbuster
+  rotate: false
+  xy: 1188, 415
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Clone Recruit
+  rotate: false
+  xy: 1244, 415
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Trooper Recruit-Republic
+  rotate: false
+  xy: 1244, 415
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Clothes
+  rotate: false
+  xy: 2024, 483
+  size: 15, 24
+  orig: 15, 24
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Colonizer
+  rotate: false
+  xy: 1300, 415
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Colonizer-Imperial
+  rotate: false
+  xy: 1356, 415
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Commander
+  rotate: false
+  xy: 1412, 415
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Contrabandist
+  rotate: false
+  xy: 1468, 415
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Council Master
+  rotate: false
+  xy: 1524, 415
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Count Dooku
+  rotate: false
+  xy: 1580, 415
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Cult Squadron
+  rotate: false
+  xy: 1636, 415
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Cultist
+  rotate: false
+  xy: 1692, 415
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Darth Vader
+  rotate: false
+  xy: 1748, 415
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Defender
+  rotate: false
+  xy: 1804, 415
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Din Djarin
+  rotate: false
+  xy: 1860, 415
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Disciple
+  rotate: false
+  xy: 1916, 415
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Teacher
+  rotate: false
+  xy: 1916, 415
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Double Agent
+  rotate: false
+  xy: 1972, 415
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Droid
+  rotate: false
+  xy: 132, 363
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Droideka
+  rotate: false
+  xy: 188, 363
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/ETA Starfighter
+  rotate: false
+  xy: 244, 363
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/EmbarkedUnit-Civilian
+  rotate: false
+  xy: 252, 77
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/EmbarkedUnit-Military
+  rotate: false
+  xy: 1556, 193
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Emperor Palpatine
+  rotate: false
+  xy: 300, 363
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Exiled Jedi
+  rotate: false
+  xy: 356, 364
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/FO Stormtrooper
+  rotate: false
+  xy: 412, 364
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/FO Tie Fighter
+  rotate: false
+  xy: 468, 365
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Field Supplier
+  rotate: false
+  xy: 524, 365
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Firespray Attack Craft
+  rotate: false
+  xy: 580, 365
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Flametrooper
+  rotate: false
+  xy: 636, 365
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Force Ghost
+  rotate: false
+  xy: 692, 365
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Great Prophet
+  rotate: false
+  xy: 748, 365
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Great Prophet-FO
+  rotate: false
+  xy: 804, 365
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Great Prophet-Imperial
+  rotate: false
+  xy: 804, 365
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Great Prophet-Separatist
+  rotate: false
+  xy: 804, 365
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Great Prophet-Sith Eternal
+  rotate: false
+  xy: 804, 365
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Great Prophet-Mandalorian
+  rotate: false
+  xy: 860, 365
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Grenadier
+  rotate: false
+  xy: 916, 365
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Shock Trooper-Smuggler
+  rotate: false
+  xy: 916, 365
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Guerrilla Recruit
+  rotate: false
+  xy: 972, 365
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Ranged Recruit-Resistance
+  rotate: false
+  xy: 972, 365
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Heavy Mech
+  rotate: false
+  xy: 1028, 365
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Heavy Mounted
+  rotate: false
+  xy: 1084, 365
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Heavy Mounted-FO
+  rotate: false
+  xy: 1140, 365
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Heavy Mounted-Imperial
+  rotate: false
+  xy: 1196, 365
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Heavy Mounted-Separatist
+  rotate: false
+  xy: 1252, 365
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Heavy Mounted-Smuggler
+  rotate: false
+  xy: 1308, 365
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Heavy Ranged
+  rotate: false
+  xy: 1364, 365
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Heavy Ranged-FO
+  rotate: false
+  xy: 1420, 365
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Heavy Ranged-Imperial
+  rotate: false
+  xy: 1476, 365
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Heavy Ranged-Mandalorian
+  rotate: false
+  xy: 1532, 365
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Heavy Ranged-Rebel
+  rotate: false
+  xy: 1588, 365
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Heavy Ranged-Republic
+  rotate: false
+  xy: 1644, 365
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Heavy Ranged-Resistance
+  rotate: false
+  xy: 1700, 365
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Heavy Ranged-Separatist
+  rotate: false
+  xy: 1756, 365
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Heavy Ranged-Smuggler
+  rotate: false
+  xy: 1812, 365
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Heavy Trooper
+  rotate: false
+  xy: 1868, 365
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Heavy Trooper-FO
+  rotate: false
+  xy: 1924, 365
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Heavy Trooper-Imperial
+  rotate: false
+  xy: 1980, 365
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Heavy Trooper-Mandalorian
+  rotate: false
+  xy: 76, 168
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Heavy Trooper-Rebel
+  rotate: false
+  xy: 76, 118
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Heavy Trooper-Republic
+  rotate: false
+  xy: 112, 313
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Heavy Trooper-Resistance
+  rotate: false
+  xy: 112, 263
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Heavy Trooper-Separatist
+  rotate: false
+  xy: 168, 313
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Heavy Trooper-Smuggler
+  rotate: false
+  xy: 168, 263
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/IG-Trooper
+  rotate: false
+  xy: 224, 313
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Infiltrator
+  rotate: false
+  xy: 224, 263
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Infiltrator-Separatist
+  rotate: false
+  xy: 280, 313
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Initiate
+  rotate: false
+  xy: 280, 263
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Padawan
+  rotate: false
+  xy: 280, 263
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Initiate-FO
+  rotate: false
+  xy: 76, 68
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Initiate-Imperial
+  rotate: false
+  xy: 76, 68
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Initiate-Separatist
+  rotate: false
+  xy: 76, 68
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Padawan-FO
+  rotate: false
+  xy: 76, 68
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Padawan-Imperial
+  rotate: false
+  xy: 76, 68
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Padawan-Separatist
+  rotate: false
+  xy: 76, 68
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Inquisitor
+  rotate: false
+  xy: 336, 313
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Inventor
+  rotate: false
+  xy: 336, 263
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Jedi Commander
+  rotate: false
+  xy: 392, 314
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Jedi Fighter
+  rotate: false
+  xy: 392, 264
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Jet Trooper
+  rotate: false
+  xy: 448, 314
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Knight
+  rotate: false
+  xy: 448, 264
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Knight of Ren
+  rotate: false
+  xy: 504, 315
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Knight-FO
+  rotate: false
+  xy: 504, 265
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Knight-Imperial
+  rotate: false
+  xy: 504, 265
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Knight-Separatist
+  rotate: false
+  xy: 504, 265
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Knight-Smuggler
+  rotate: false
+  xy: 504, 265
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Kylo Ren
+  rotate: false
+  xy: 560, 315
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Luke Skywalker
+  rotate: false
+  xy: 560, 265
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Magnaguard
+  rotate: false
+  xy: 616, 315
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Master
+  rotate: false
+  xy: 616, 265
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Master Strategist
+  rotate: false
+  xy: 672, 315
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Master-FO
+  rotate: false
+  xy: 672, 265
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Master-Imperial
+  rotate: false
+  xy: 672, 265
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Master-Separatist
+  rotate: false
+  xy: 672, 265
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Master-Smuggler
+  rotate: false
+  xy: 672, 265
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Sith Master
+  rotate: false
+  xy: 672, 265
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Mech Destroyer
+  rotate: false
+  xy: 728, 315
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Medic
+  rotate: false
+  xy: 728, 265
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Mobile Cannon
+  rotate: false
+  xy: 784, 315
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Mobile Turret
+  rotate: false
+  xy: 784, 265
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Mounted Recruit
+  rotate: false
+  xy: 840, 315
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Mounted Recruit-Imperial
+  rotate: false
+  xy: 840, 265
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Mounted Recruit-Separatist
+  rotate: false
+  xy: 896, 315
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Mounted Recruit-Smuggler
+  rotate: false
+  xy: 896, 265
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Mounted Trooper
+  rotate: false
+  xy: 952, 315
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Mounted Trooper-Imperial
+  rotate: false
+  xy: 952, 265
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Mounted Trooper-Separatist
+  rotate: false
+  xy: 1008, 315
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Obi-Wan Kenobi
+  rotate: false
+  xy: 1008, 265
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Order Knight
+  rotate: false
+  xy: 1064, 315
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Patrol Speeder
+  rotate: false
+  xy: 1064, 265
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Probe Droid
+  rotate: false
+  xy: 1120, 315
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Protocol Droid
+  rotate: false
+  xy: 1120, 265
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Pummel
+  rotate: false
+  xy: 1176, 315
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Ranged Clone
+  rotate: false
+  xy: 1176, 265
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Ranged Trooper-Republic
+  rotate: false
+  xy: 1176, 265
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Ranged Guard
+  rotate: false
+  xy: 1232, 315
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Ranged Recruit
+  rotate: false
+  xy: 1232, 265
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Ranged Recruit-FO
+  rotate: false
+  xy: 1288, 315
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Ranged Recruit-Imperial
+  rotate: false
+  xy: 1288, 265
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Ranged Recruit-Mandalorian
+  rotate: false
+  xy: 1344, 315
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Ranged Recruit-Rebel
+  rotate: false
+  xy: 1344, 265
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Ranged Recruit-Separatist
+  rotate: false
+  xy: 1400, 315
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Ranged Recruit-Smuggler
+  rotate: false
+  xy: 1400, 265
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Ranged Trooper
+  rotate: false
+  xy: 1456, 315
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Ranged Trooper-FO
+  rotate: false
+  xy: 1456, 265
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Ranged Trooper-Imperial
+  rotate: false
+  xy: 1512, 315
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Ranged Trooper-Mandalorian
+  rotate: false
+  xy: 1512, 265
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Ranged Trooper-Rebel
+  rotate: false
+  xy: 1568, 315
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Ranged Trooper-Resistance
+  rotate: false
+  xy: 1568, 265
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Ranged Trooper-Separatist
+  rotate: false
+  xy: 1624, 315
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Ranged Trooper-Smuggler
+  rotate: false
+  xy: 1624, 265
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Rebel Soldier
+  rotate: false
+  xy: 1680, 315
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Repeater Trooper
+  rotate: false
+  xy: 1680, 265
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Repeater Trooper-FO
+  rotate: false
+  xy: 1736, 315
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Repeater Trooper-Imperial
+  rotate: false
+  xy: 1736, 265
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Repeater Trooper-Mandalorian
+  rotate: false
+  xy: 1792, 315
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Repeater Trooper-Rebel
+  rotate: false
+  xy: 1792, 265
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Repeater Trooper-Republic
+  rotate: false
+  xy: 1848, 315
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Repeater Trooper-Resistance
+  rotate: false
+  xy: 1848, 265
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Repeater Trooper-Separatist
+  rotate: false
+  xy: 1904, 315
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Repeater Trooper-Smuggler
+  rotate: false
+  xy: 1904, 265
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Republic Commando
+  rotate: false
+  xy: 1960, 315
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Rey
+  rotate: false
+  xy: 1960, 265
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Rocket Trooper
+  rotate: false
+  xy: 60, 18
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Rocket Trooper-FO
+  rotate: false
+  xy: 116, 18
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Rocket Trooper-Imperial
+  rotate: false
+  xy: 132, 213
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Rocket Trooper-Mandalorian
+  rotate: false
+  xy: 132, 163
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Rocket Trooper-Rebel
+  rotate: false
+  xy: 188, 213
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Rocket Trooper-Republic
+  rotate: false
+  xy: 132, 113
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Rocket Trooper-Resistance
+  rotate: false
+  xy: 188, 163
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Rocket Trooper-Smuggler
+  rotate: false
+  xy: 244, 213
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Royal Guard
+  rotate: false
+  xy: 188, 113
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Sail Barge
+  rotate: false
+  xy: 244, 163
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Scanner
+  rotate: false
+  xy: 300, 213
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Scout Recruit
+  rotate: false
+  xy: 244, 113
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Scout Recruit-FO
+  rotate: false
+  xy: 300, 163
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Scout Recruit-Imperial
+  rotate: false
+  xy: 300, 113
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Scout Recruit-Rebel
+  rotate: false
+  xy: 356, 213
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Scout Recruit-Resistance
+  rotate: false
+  xy: 356, 163
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Scout Recruit-Separatist
+  rotate: false
+  xy: 356, 113
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Scout Recruit-Smuggler
+  rotate: false
+  xy: 412, 214
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Scout Trooper
+  rotate: false
+  xy: 412, 164
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Scout Trooper-Rebel
+  rotate: false
+  xy: 412, 164
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Scout Trooper-FO
+  rotate: false
+  xy: 412, 114
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Scout Trooper-Imperial
+  rotate: false
+  xy: 468, 214
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Scout Trooper-Resistance
+  rotate: false
+  xy: 468, 164
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Scout Trooper-Separatist
+  rotate: false
+  xy: 468, 114
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Scout Trooper-Smugglers
+  rotate: false
+  xy: 524, 215
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Security Elite
+  rotate: false
+  xy: 524, 165
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Security Guard
+  rotate: false
+  xy: 580, 215
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Shock Trooper
+  rotate: false
+  xy: 524, 115
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Shock Trooper-FO
+  rotate: false
+  xy: 580, 165
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Shock Trooper-Imperial
+  rotate: false
+  xy: 636, 215
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Shock Trooper-Mandalorian
+  rotate: false
+  xy: 580, 115
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Shock Trooper-Rebel
+  rotate: false
+  xy: 636, 165
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Shock Trooper-Republic
+  rotate: false
+  xy: 692, 215
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Shock Trooper-Resistance
+  rotate: false
+  xy: 636, 115
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Shock Trooper-Separatist
+  rotate: false
+  xy: 692, 165
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Sith Assassin
+  rotate: false
+  xy: 748, 215
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Sith Seeker
+  rotate: false
+  xy: 692, 115
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Sith Trooper
+  rotate: false
+  xy: 748, 165
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Ski Speeder
+  rotate: false
+  xy: 804, 215
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Smuggling Droid
+  rotate: false
+  xy: 748, 115
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Snowspeeder
+  rotate: false
+  xy: 804, 165
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Speeder Gang
+  rotate: false
+  xy: 860, 215
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Spider Tank
+  rotate: false
+  xy: 804, 115
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Standard Bomber
+  rotate: false
+  xy: 860, 165
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Standard Fighter
+  rotate: false
+  xy: 916, 215
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Standard Interceptor
+  rotate: false
+  xy: 860, 115
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Star Fleet
+  rotate: false
+  xy: 4, 154
+  size: 64, 56
+  orig: 64, 56
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Stormtrooper
+  rotate: false
+  xy: 916, 165
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Strategist
+  rotate: false
+  xy: 972, 215
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Strategist-Separatist
+  rotate: false
+  xy: 916, 115
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/TIE Bomber
+  rotate: false
+  xy: 972, 165
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/TIE Fighter
+  rotate: false
+  xy: 1028, 215
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Techmaster
+  rotate: false
+  xy: 972, 115
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Temple Guard
+  rotate: false
+  xy: 1028, 165
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Trooper
+  rotate: false
+  xy: 1084, 215
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Trooper Recruit
+  rotate: false
+  xy: 1028, 115
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Trooper Recruit-FO
+  rotate: false
+  xy: 1084, 165
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Trooper-FO
+  rotate: false
+  xy: 1084, 165
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Trooper Recruit-Imperial
+  rotate: false
+  xy: 1140, 215
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Trooper Recruit-Mandalorian
+  rotate: false
+  xy: 1084, 115
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Trooper Recruit-Rebel
+  rotate: false
+  xy: 1140, 165
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Trooper Recruit-Resistance
+  rotate: false
+  xy: 1196, 215
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Trooper Recruit-Separatist
+  rotate: false
+  xy: 1140, 115
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Trooper Recruit-Smuggler
+  rotate: false
+  xy: 1196, 165
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Trooper-Imperial
+  rotate: false
+  xy: 1252, 215
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Trooper-Mandalorian
+  rotate: false
+  xy: 1196, 115
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Trooper-Rebel
+  rotate: false
+  xy: 1252, 165
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Trooper-Rebel Alliance
+  rotate: false
+  xy: 4, 90
+  size: 64, 56
+  orig: 64, 56
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Trooper-Republic
+  rotate: false
+  xy: 1308, 215
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Trooper-Resistance
+  rotate: false
+  xy: 1252, 115
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Trooper-Separatist
+  rotate: false
+  xy: 1308, 165
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Trooper-Smuggler
+  rotate: false
+  xy: 1364, 215
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Vanguard
+  rotate: false
+  xy: 1308, 115
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Vulture Droid
+  rotate: false
+  xy: 1364, 165
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/X-Wing
+  rotate: false
+  xy: 1420, 215
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Y-Wing
+  rotate: false
+  xy: 1364, 115
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Yoda
+  rotate: false
+  xy: 1420, 165
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1

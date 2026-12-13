@@ -27,7 +27,8 @@
 			"[+4 Food] [in capital] <starting from the [Level 4]>", 
 			"[+1 Food] [in all cities] <before the [Level 2]>",
 			"[+2 Food] [in all cities] <starting from the [Level 2]> <before the [Level 4]>",
-			"[+3 Food] [in all cities] <starting from the [Level 4]>"
+			"[+3 Food] [in all cities] <starting from the [Level 4]>",
+            "[+5]% growth [in all cities]"
 		],
         "color": [56, 255, 112]
     },
@@ -48,13 +49,13 @@
     {
         "name": "Militaristic",
         "friendBonusUniques": [
-			"Provides military units every ≈[20] turns",
+			"Provides [{Military} {Land}] units every ≈[20] turns",
 			"[+1]% Strength <for [Military] units> <before the [Level 2]>",
 			"[+2]% Strength <for [Military] units> <starting from the [Level 2]> <before the [Level 4]>",
 			"[+5]% Strength <for [Military] units> <starting from the [Level 4]>"
 		],
         "allyBonusUniques": [
-			"Provides military units every ≈[17] turns",
+			"Provides [{Military} {Land}] units every ≈[16] turns",
 			"[+2]% Strength <for [Military] units> <before the [Level 2]>",
 			"[+5]% Strength <for [Military] units> <starting from the [Level 2]> <before the [Level 4]>",
 			"[+10]% Strength <for [Military] units> <starting from the [Level 4]>"
@@ -87,7 +88,7 @@
             "[+6 Science] <before the [Level 2]>",
             "[+12 Science] <starting from the [Level 2]> <before the [Level 4]>",
             "[+26 Science] <starting from the [Level 4]>",
-			"[+1 Science] from every [Tech]"
+			"[+1 Science] from every specialist [in all cities]"
         ],
         "color": [55, 55, 255]
     },
